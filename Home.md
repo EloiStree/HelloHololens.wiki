@@ -1,22 +1,23 @@
 # Hello Hololens for Video Game industry
-**Subjet:**  The Hello Hololens for Unity is a introduction workshop to offer knowledge about how to create serious game for the Hololens for people that want to work on the device in a near future.
+**Subject:**  The Hello Hololens for Unity is a introduction workshop to offer knowledge about how to create serious game for the Hololens for people that want to work on the device in a near future.
 
-**Objectif:**    
+**Objective:**    
 Minimum
 - Understand the current state of the Hololens 
-- Be able to create a hello world projet in Unity for Hololens
+- Be able to create a hello world project in Unity for Hololens
 - Have a understanding of the video game industry in Belgium    
-- Have a good undestanding of what is AR-VR-MR-XR
+- Have a good understanding of what is AR-VR-MR-XR
 
 Maxium
-- Have basic undestanding of the hololens tool kit
-- Have a basic undestanding of game design for serious game
+- Have basic understanding of the Hololens tool kit
+- Have a basic understanding of game design for serious game
 - [Bonus] Hello Universal Window Program for WMR
 
 ## Is the workshop for you ?
 - Required
   - You can speak/understand english
   - You have basic understanding of C#
+    - Expected: Able to play to [CodeinGame Challenges](https://www.codingame.com/contests/finished)
   - You want to work under Unity3D with the Hololens
   - You want to make a game, or app, on the Hololens in the future
 - Bonus: Junior
@@ -29,57 +30,58 @@ Maxium
   - You want to explore the Hololens Toolkit
   - You want to create a UWP app for the Hololens environment
   - You know the Hololens but want to work in video game industry
-  - You need something specific (Contact: [Eloi Strée](#))
+  - You need something specific (Contact: [Eloi Strée](https://eloistree.com/))
 
 ------------------------
 
 
 # In The scheduling
 ## Day 1:
-**Subjet:** Game Design & serious games for Hololens.  
-**Objectif:**  
+**Subject:** Game Design & serious games for Hololens.  
+**Objective:**  
 *"A serious game is before everything ... a game !"  
 Laurent Grumieux*  
 ### About
-(Learn what required skills in the game design and in the serious game industry you need to understand and use in your every day life of video game entreprenor.")   
+(Learn what required skills in the game design and in the serious game industry you need to understand and use in your every day life of video game entrepreneur.")   
 
 ------------------------
 ## Day 2:
-**Subjet:**  Your first Hologram in Unity3D  
-**Objectif:**  
+**Subject:**  Your first Hologram in Unity3D  
+**Objective:**  
 - Learn to use the Unity3D interfaces by creating a Star Wars hologram.  
 - Learn to export the hologram as a Hololens appliation.
 
 ### About
-Video
-  - [Exercice Introduction](#)
-  - [Exercice Solution](#)  
+Exercise
+  - [Exercise Introduction](Day2)
+  - [Exercise Solution](Day2_Solution)  
 
-Where to start:
-- [Unity interface tutorials](#)
-- [Tutorial on the web](#)
 
 ------------------------
 
 ## Day 3:
-**Subjet:**  You are not enginer, you are script users"  
+**Subject:**  Ready to use 
 **Objectif:**  
-- Philosophy of Unity4D: VRTK, Unity Store, unitypackage ---> HoloToolKit (1h)
+- Philosophy of Unity4D: VRTK, Unity Store, unitypackage, HoloToolKit (1h)
 - 
 
 ### About
-Information about the workshop
+Exercise
+  - [Exercise Introduction](Day3)
+  - [Exercise Solution](WIP)  
 
 ------------------------
 
 ## Day 4:
-**Subjet:**  d
-**Objectif:** d    
-- Learn about different XR technics to track object and people in space (1h)
-- 
+**Subjet:**  Let's rob the bank!
+**Objectif:**    
+- Learn about different XR technologies to track object and people in space (1h)
+- Learn to use the environment around the player in your game.
 
 ### About
-Information about the workshop
+Exercise
+  - [Exercise Introduction](Day4)
+  - [Exercise Solution](WIP)  
 
 ------------------------
 
