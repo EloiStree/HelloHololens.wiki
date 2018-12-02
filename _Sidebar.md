@@ -1,15 +1,15 @@
 ## Index
 - Introduction
-- Day 1
+- Day 1: "Serious Game"
 - Day 2: "My Only Hope"
-  - [Exercice](WIP)
+  - [Exercise](WIP)
   - [Solution](WIP)
 - Day 3: "Ready to use"
-  - [Exercice](WIP)
+  - [Exercise](WIP)
   - [Solution](WIP)
 
 - Day 4: "Rob the bank"
-  - [Exercice](WIP)
+  - [Exercise](WIP)
   - [Solution](WIP)
 - Day 5: "Gaming industry"
   - [Register question(s) for Q&A](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
