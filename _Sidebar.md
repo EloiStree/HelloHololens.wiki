@@ -1,14 +1,14 @@
 ## Index
 - Introduction
 - Day 1
-- Day 2: "You're My Only Hope"
+- Day 2: "My Only Hope"
   - [Exercice](WIP)
   - [Solution](WIP)
-- Day 3: "Ready to use philosophy"
+- Day 3: "Ready to use"
   - [Exercice](WIP)
   - [Solution](WIP)
 
-- Day 4: "Let's rob the bank"
+- Day 4: "Rob the bank"
   - [Exercice](WIP)
   - [Solution](WIP)
 - Day 5: "Q&A & gaming industry"
