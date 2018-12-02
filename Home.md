@@ -60,7 +60,7 @@ Exercise
 ------------------------
 
 ## Day 3:
-**Subject:**  Ready to use 
+**Subject:**  Ready to use  
 **Objectif:**  
 - Philosophy of Unity4D: VRTK, Unity Store, unitypackage, HoloToolKit (1h)
 - 
@@ -73,7 +73,7 @@ Exercise
 ------------------------
 
 ## Day 4:
-**Subjet:**  Let's rob the bank!
+**Subjet:**  Let's rob the bank!  
 **Objectif:**    
 - Learn about different XR technologies to track object and people in space (1h)
 - Learn to use the environment around the player in your game.
