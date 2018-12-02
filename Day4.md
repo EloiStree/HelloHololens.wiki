@@ -1,7 +1,6 @@
-# Day 4: Rob the Bank
+# Day 4: Let's rob the bank !
 ![Lasers Exemple](https://img.staticbg.com/images/upload/2015/06/SKU250813(10).jpg)  
 ![Rob The bank](https://img.maximummedia.ie/joe_ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwOlxcXC9cXFwvbWVkaWEtam9lLm1heGltdW1tZWRpYS5pZS5zMy5hbWF6b25hd3MuY29tXFxcL3dwLWNvbnRlbnRcXFwvdXBsb2Fkc1xcXC8yMDE0XFxcLzA0XFxcL3JvYmJlcjIuanBnXCIsXCJ3aWR0aFwiOjc2NyxcImhlaWdodFwiOjQzMSxcImRlZmF1bHRcIjpcImh0dHBzOlxcXC9cXFwvd3d3LmpvZS5pZVxcXC9hc3NldHNcXFwvaW1hZ2VzXFxcL2pvZVxcXC9uby1pbWFnZS5wbmc_dj01XCJ9IiwiaGFzaCI6IjQzMWEyNzY2ZTlkNjg1NzQxMDNiNTIzZTFiZGI2ODcyYWJiNjc0NWIifQ==/robber2.jpg)
-Today, we are going to rob a bank !  
 
 
 
