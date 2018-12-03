@@ -23,12 +23,12 @@ Maxium
     - Understanding of object oriented programming 
   - You want to work under Unity3D with the Hololens
   - You want to make a game, or app, on the Hololens in the future
-- Bonus: Junior
+- Junior
   - You want to try the Hololens 
   - You want to create a Hello World game for Hololens
   - You want to understand the building block basic of game design
   - You want to understand the basic of the video game industry in Belgium
-- Bonus: Expert
+- Expert
   - You want to ask complex question(s) on AR / VR industry
   - You want to explore the Hololens Toolkit
   - You want to create a UWP app for the Hololens environment
