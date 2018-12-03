@@ -55,7 +55,7 @@ Laurent Grumieux*
 **Objective:**  
 - Lecture to learn the basic of Unity3D interfaces (1h)
 - Learn to use the Unity3D interfaces by creating a Star Wars hologram.  
-- Learn to export the hologram as a Hololens appliation.
+- Learn to export the hologram as a Hololens application.
 
 ### About
 Exercise
