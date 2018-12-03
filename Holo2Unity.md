@@ -1,0 +1,1 @@
+[![](https://preview.redd.it/3sbphhmrsiv01.png?width=960&crop=smart&auto=webp&s=1b0b99d5a08c2f7b4ce853ed828551eb96760688)](https://www.reddit.com/r/HoloLens/comments/8gln5a/hololens_development_these_days/)
