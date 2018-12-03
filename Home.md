@@ -89,21 +89,30 @@ Exercise
 
 ------------------------
 
-## Day 5: 
-**Subjet:**  d
-**Objectif:** d    
+## Day 5: Question / Answers & Video game industry in Belgium 
+**Subjet:** What is the possibilities for video game entrepreneur?
+**Objectif:**  
+- Learn about the game industry
+- Answer participants questions 
+- Learn about possibilities in Belgium industry
+  - Based on Alexander Wyns past
+  - Based on Eloi Strée past
+  - Based on companies co-existing in Belgium   
 
 ### About
-Information about the workshop
+The Belgium video game industry is not an easy road... But still, it don't mean that it is an impossible one.  
+The small Belgian economy in the video game industry is growing slowly but surely.  
+One big advantage: a small land bring a well connected and strong community.  
 
 ------------------------
 
-# Question / Support
-## Alexis / Organizer
- [Website](#) - [Linked In](#) - [Twitter](#)
+# The team
+## Alexis Paternostre / Organizer
+ [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)
 ## Alexandre Wyns / Game Designer
- [Website](#) - [Linked In](#) - [Twitter](#)
+ [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)
 ## Éloi Strée / Unity & XR Expert
- [Website](#) - [Linked In](#) - [Twitter](#)
+ [Website](https://eloistree.com) - [LinkedIn](https://www.linkedin.com/in/eloistree/)
+
 # Where & When
 MIC Brussels, April 2019
