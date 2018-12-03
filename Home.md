@@ -110,10 +110,13 @@ One big advantage: a small land bring a well connected and strong community.
 
 # The team
 ## Alexis Paternostre / Organizer
- [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)
+![Photo](https://media.licdn.com/dms/image/C4E03AQE6sCORMYPTbg/profile-displayphoto-shrink_800_800/0?e=1549497600&v=beta&t=B-7aN_clO3Klxc0mz_asFMKFIR9MWJu0Ye-Qr0oYLQU)    
+ [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)  
 ## Alexandre Wyns / Game Designer
- [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)
+![Photo](https://media.licdn.com/dms/image/C4E03AQH2URq82Wg-9Q/profile-displayphoto-shrink_800_800/0?e=1549497600&v=beta&t=Uby2QNjDr4gLRltaTomfwOW9a6GZEmratcp3chPNpmU)  
+ [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)  
 ## Éloi Strée / Unity & XR Expert
+![Photo](https://media.licdn.com/dms/image/C5603AQEl6I6HwJVxEw/profile-displayphoto-shrink_200_200/0?e=1549497600&v=beta&t=k1_L4teGbMB4DbcwA-Bis9O-mgoX1LifEemq1c-eSAc)   
  [Website](https://eloistree.com) - [LinkedIn](https://www.linkedin.com/in/eloistree/)
 
 # Where & When
