@@ -10,9 +10,9 @@ Minimum
 - Have a good understanding of what is AR-VR-MR-XR
 
 Maxium
-- Have basic understanding of the Hololens tool kit
+- Have a basic understanding of the Hololens tool kit
 - Have a basic understanding of game design for serious game
-- [Bonus] Hello Universal Window Program for WMR
+- **Bonus** Learn how to create Universal Window Program for WMR
 
 ## Is the workshop for you ?
 - Required
