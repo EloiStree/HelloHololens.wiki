@@ -1,5 +1,5 @@
 # Hello Hololens for Video Game industry
-**Subject:**  The Hello Hololens for Unity is a introduction workshop to offer knowledge about how to create serious game for the Hololens for people that want to work on the device in a near future.
+**Subject:**  The Hello Hololens for Unity is a introduction workshop to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
 
 **Objective:**    
 Minimum
