@@ -17,6 +17,7 @@
 -------------
 ## Research in progress
 - [Games](Games)
+- [Applications](Applications)
 
 ---------------
 ## Annex
