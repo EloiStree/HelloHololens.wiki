@@ -92,7 +92,7 @@ Exercise
 ------------------------
 
 ## Day 5: Question / Answers & Video game industry in Belgium 
-**Subjet:** What is the possibilities for video game entrepreneur?
+**Subjet:** What is the possibilities for video game entrepreneur?  
 **Objectif:**  
 - Learn about the game industry
 - Answer participants questions 
