@@ -41,7 +41,7 @@ Maxium
 **Subject:** Game Design & serious games for Hololens.  
 **Objective:**  
 - Learn about the game design specifics to the Hololens
-- Learn what is the serious game industry
+- Learn what is the serious game industry   
 *(Need to be check with Alexandre Wyns)*
 ### About
 *"A serious game is before everything ... a game !"  
