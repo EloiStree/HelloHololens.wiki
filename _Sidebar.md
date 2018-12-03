@@ -1,5 +1,5 @@
 ## Index
-- Introduction
+- [Introduction](Home)
 - Day 1: "Serious Game"
   - [Information](Day1)
 - Day 2: "My Only Hope"
