@@ -1,6 +1,6 @@
 # Hello Hololens for Video Game industry
 ![Game Example of Hololens](https://cdn.pocket-lint.com/r/s/970x/assets/images/135527-games-news-microsoft-hololens-gets-3-000-price-and-project-x-ray-mixed-reality-game-revealed-image1-eyx1t8BLf2.png)
-**Subject:**  The Hello Hololens for Unity is a introduction workshop to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
+**Subject:**  The "Hello Hololens" workshop for Unity is a introduction workshop to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
 
 **Objective:**    
 Minimum
