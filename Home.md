@@ -19,7 +19,7 @@ Maxium
   - You can speak/understand english
   - You have basic understanding of C#
     - Expected level: Able to play to [CodeinGame Challenges](https://www.codingame.com/contests/finished)
-    - Accepted level: Able to play to [CodeinGame Training](https://www.codingame.com/training)
+    - Acceptable level: Able to play to [CodeinGame Training](https://www.codingame.com/training)
   - You want to work under Unity3D with the Hololens
   - You want to make a game, or app, on the Hololens in the future
 - Bonus: Junior
