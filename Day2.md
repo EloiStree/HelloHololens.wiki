@@ -1,2 +1,4 @@
 # Day 2: Hello Unity & Hololens
 ![](http://thehomelesscharity.org/wp-content/uploads/2017/04/50-ways-star-wars-can-help-junior-doctors-survive-foundation-training-7-638.jpg)
+
+![WIP](https://camo.githubusercontent.com/d22d5c96fcd38212a83e9140e95c149ad8b8c664/68747470733a2f2f696d6167652e6672656570696b2e636f6d2f667265652d766563746f722f67656f6d65747269632d6261636b67726f756e642d776974682d746578742d6f662d636f6d696e672d736f6f6e5f313031372d353036392e6a7067)
