@@ -23,6 +23,7 @@ Section of the workshop in development
 - [Daily Users ?](DailyUsers)
 - [Reviews](Reviews)
 - [UWP](UWP)
+- [Holo & Unity](Holo2Unity)
 ---------------
 ## Annex
 - [CodingGame Tools](https://github.com/EloiStree/2018_03_04_LearnByPlaying/wiki)
