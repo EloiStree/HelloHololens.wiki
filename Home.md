@@ -39,22 +39,25 @@ Maxium
 ## Day 1:
 **Subject:** Game Design & serious games for Hololens.  
 **Objective:**  
+- Learn about the game design specifics to the Hololens
+- Learn what is the serious game industry
+*(Need to be check with Alexandre Wyns)*
+### About
 *"A serious game is before everything ... a game !"  
 Laurent Grumieux*  
-### About
-(Learn what required skills in the game design and in the serious game industry you need to understand and use in your every day life of video game entrepreneur.")   
 
 ------------------------
 ## Day 2:
 **Subject:**  Your first Hologram in Unity3D  
 **Objective:**  
+- Lecture to teach the basic of Unity3D interfaces (1h)
 - Learn to use the Unity3D interfaces by creating a Star Wars hologram.  
 - Learn to export the hologram as a Hololens appliation.
 
 ### About
 Exercise
-  - [Exercise Introduction](Day2)
-  - [Exercise Solution](Day2_Solution)  
+  - [Introduction](Day2)
+  - [Solution](WIP)  
 
 
 ------------------------
@@ -62,26 +65,26 @@ Exercise
 ## Day 3:
 **Subject:**  Ready to use  
 **Objectif:**  
-- Philosophy of Unity4D: VRTK, Unity Store, unitypackage, HoloToolKit (1h)
-- 
+- Lecture about philosophy of Unity3D: VRTK, Unity Store, unitypackage... (1h)
+- Exploration & exercises on the HoloToolKit code.
 
 ### About
 Exercise
-  - [Exercise Introduction](Day3)
-  - [Exercise Solution](WIP)  
+  - [Introduction](Day3)
+  - [Solution](WIP)  
 
 ------------------------
 
 ## Day 4:
 **Subjet:**  Let's rob the bank!  
 **Objectif:**    
-- Learn about different XR technologies to track object and people in space (1h)
+- Lecture about different XR technologies to track object and people in space (1h)
 - Learn to use the environment around the player in your game.
 
 ### About
 Exercise
-  - [Exercise Introduction](Day4)
-  - [Exercise Solution](WIP)  
+  - [Introduction](Day4)
+  - [Solution](WIP)  
 
 ------------------------
 
