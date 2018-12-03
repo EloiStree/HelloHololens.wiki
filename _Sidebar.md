@@ -15,7 +15,8 @@
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
 
 -------------
-## Research in progress
+## Work in progress
+Section of the workshop in development
 - [Where to start](WhereToStart) 
 - [Games](Games)
 - [Applications](Applications)
