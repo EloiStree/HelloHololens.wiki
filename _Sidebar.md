@@ -19,6 +19,7 @@
 - [Games](Games)
 - [Applications](Applications)
 - [Daily Users ?](DailyUsers)
+- [Reviews](Reviews)
 - [UWP](UWP)
 ---------------
 ## Annex
