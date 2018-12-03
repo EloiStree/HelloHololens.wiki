@@ -14,6 +14,10 @@
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
 
+-------------
+## Research in progress
+- [Games](Games)
+
 ---------------
 ## Annex
 - [CodingGame Tools](https://github.com/EloiStree/2018_03_04_LearnByPlaying/wiki)
