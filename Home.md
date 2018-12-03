@@ -51,7 +51,7 @@ Laurent Grumieux*
 ## Day 2:
 **Subject:**  Your first Hologram in Unity3D  
 **Objective:**  
-- Lecture to teach the basic of Unity3D interfaces (1h)
+- Lecture to learn the basic of Unity3D interfaces (1h)
 - Learn to use the Unity3D interfaces by creating a Star Wars hologram.  
 - Learn to export the hologram as a Hololens appliation.
 
