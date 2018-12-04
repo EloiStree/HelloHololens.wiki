@@ -33,7 +33,7 @@
 ## Good
 - [Game Outside](https://www.reddit.com/r/HoloLens/comments/7s9wad/sword_art_online_bringing_a_vr_anime_to_real_life/)
 - [Holo school](https://www.youtube.com/watch?time_continue=532&v=Gi5dtNQFgts)
-- [Quadro Coopter][https://www.reddit.com/r/augmentedreality/comments/7p7lq1/using_a_hololens_to_control_a_quadcopter_with/)
+- [Quadro Coopter](https://www.reddit.com/r/augmentedreality/comments/7p7lq1/using_a_hololens_to_control_a_quadcopter_with/)
 - [Train keeper, football](https://www.reddit.com/r/HoloLens/comments/7nvwod/time_to_learn_football_on_hololens/)
 - [Measure Holo vs ARKit](https://www.reddit.com/r/HoloLens/comments/7jpdt4/hololens_mapping_vs_arkit_mapping/)
 - [Tennis](https://www.reddit.com/r/HoloLens/comments/7imb1d/lets_train_in_tennis_with_hololens/)
