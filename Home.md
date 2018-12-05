@@ -2,11 +2,11 @@
 ![Game Example of Hololens](https://cdn.pocket-lint.com/r/s/970x/assets/images/135527-games-news-microsoft-hololens-gets-3-000-price-and-project-x-ray-mixed-reality-game-revealed-image1-eyx1t8BLf2.png)
 **Subject:**  The "Hello Hololens" workshop for Unity is a introduction to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
 
-**Objective:**    
+**Objective:**  
 Minimum
 - Understand the current state of the Hololens 
 - Be able to create a hello world project in Unity for Hololens
-- Have a understanding of the video game industry in Belgium    
+- Have a understanding of the video game industry in Belgium  
 - Have a good understanding of what is AR-VR-MR-XR
 
 Maxium
@@ -19,7 +19,6 @@ Maxium
   - You can speak/understand english
   - You have basic understanding of C#
     - Expected level: Able to play to [CodeinGame Challenges](https://www.codingame.com/contests/finished)
-    - Acceptable level: Able to play to [CodeinGame Training](https://www.codingame.com/training)
     - Understanding of object oriented programming 
   - You want to work under Unity3D with the Hololens
   - You want to make a game, or app, on the Hololens in the future
@@ -102,22 +101,28 @@ Exercise
   - Based on companies co-existing in Belgium   
 
 ### About
-The Belgium video game industry is not an easy road... But still, it don't mean that it is an impossible one.  
+The Belgium video game industry is not an easy road...  
+But still, it don't mean that it is an impossible one.  
+
 The small Belgian economy in the video game industry is growing slowly but surely.  
-One big advantage: a small land bring a well connected and strong community.  
 
 ------------------------
 
 # The team
 ## Alexis Paternostre / Organizer
-![Photo](https://media.licdn.com/dms/image/C4E03AQE6sCORMYPTbg/profile-displayphoto-shrink_800_800/0?e=1549497600&v=beta&t=B-7aN_clO3Klxc0mz_asFMKFIR9MWJu0Ye-Qr0oYLQU)    
+![Alexis Photo](Image/Alexis_Paternostre.jpeg)    
  [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)  
 ## Alexandre Wyns / Game Designer
-![Photo](https://media.licdn.com/dms/image/C4E03AQH2URq82Wg-9Q/profile-displayphoto-shrink_800_800/0?e=1549497600&v=beta&t=Uby2QNjDr4gLRltaTomfwOW9a6GZEmratcp3chPNpmU)  
+![Alexandre Photo](Image/Alexandre_Wyns.jpeg)  
  [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)  
 ## Éloi Strée / Unity & XR Expert
-![Photo](https://media.licdn.com/dms/image/C5603AQEl6I6HwJVxEw/profile-displayphoto-shrink_200_200/0?e=1549497600&v=beta&t=k1_L4teGbMB4DbcwA-Bis9O-mgoX1LifEemq1c-eSAc)   
+![Eloi Photo](Image/Eloi_Stree.jpeg)   
  [Website](https://eloistree.com) - [LinkedIn](https://www.linkedin.com/in/eloistree/)
 
 # Where & When
-MIC Brussels, April 2019
+![](Image/WorkshopMIC_Map.png)
+Microsoft Innovation Center Brussels, Rue Montoyer, 1000 Bruxelles  
+ 8-12th April 2019
+
+Find the EventBrite description & tickets, here:  
+(Incoming)
