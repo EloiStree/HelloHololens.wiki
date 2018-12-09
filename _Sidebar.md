@@ -25,7 +25,7 @@ Section of the workshop in development
 - [UWP](UWP)
 - [Holo & Unity](Holo2Unity)
 ---------------
-## Annex
+## External Annex
 - [CodingGame Tools](https://github.com/EloiStree/2018_03_04_LearnByPlaying/wiki)
 - [Learn Unity *(fr)*](http://eloistree.page.link/unity)
 - [Learn VR *(fr)*](http://eloistree.page.link/vr)
