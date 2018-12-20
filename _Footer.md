@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/ezZpGj-btsopdNexWbdKSBbub9L1HxcMA7vbxcTX9bCGP74D6Z5yUUaEtazyFTF5yWH5=w2247-h1264)
+![ ](Image/b8lrdvcium6511xbgl9z05j6rnbk9bdu.png)
 Warning: This course is not a released version.     
 For any questions, you can find me here:       
 https://eloistree.com

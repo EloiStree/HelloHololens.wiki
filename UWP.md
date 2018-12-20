@@ -5,4 +5,4 @@
 
 # Multi Instance UWP
 Keywords: unity, uwp, SupportsMultipleInstances, multi-instance
-[![UWP Multi Instance](https://www.windowscentral.com/sites/wpcentral.com/files/styles/large/public/field/image/2018/02/windows-10-uwp-multi-instance-example.jpg)](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/multi-instance-uwp)  https://docs.microsoft.com/en-us/windows/uwp/launch-resume/multi-instance-uwp
+[![UWP Multi Instance](Image/lujllm9kcc0aghlkrxhxgvd50r5i58y3.jpg)](https://docs.microsoft.com/en-us/windows/uwp/launch-resume/multi-instance-uwp)  https://docs.microsoft.com/en-us/windows/uwp/launch-resume/multi-instance-uwp

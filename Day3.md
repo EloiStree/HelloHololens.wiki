@@ -1,7 +1,7 @@
 # Day 3: Ready to use
-![Mixed reality Toolkit image](https://cdn-images-1.medium.com/max/2000/1*Z83JYRokg7nis5UoSdqdQQ.png)
+![Mixed reality Toolkit image](Image/obop8el15k1ur1eusbz3u33kyeynnvbv.png)
 - [Mixed Reality Toolkit Code](https://github.com/Microsoft/MixedRealityToolkit-Unity)
 - [Exploration Tutorial](https://medium.com/@dongyoonpark/open-source-building-blocks-for-windows-mixed-reality-experiences-hololens-mixedrealitytoolkit-28a0a16ebb61)
 
 ## Exercise
-![WIP](https://camo.githubusercontent.com/d22d5c96fcd38212a83e9140e95c149ad8b8c664/68747470733a2f2f696d6167652e6672656570696b2e636f6d2f667265652d766563746f722f67656f6d65747269632d6261636b67726f756e642d776974682d746578742d6f662d636f6d696e672d736f6f6e5f313031372d353036392e6a7067)
+![WIP](Image/15pthux13b8pz80ielibhkvjscaxspzs.png)
