@@ -1,3 +1,3 @@
-[![](https://preview.redd.it/3sbphhmrsiv01.png?width=960&crop=smart&auto=webp&s=1b0b99d5a08c2f7b4ce853ed828551eb96760688)](https://www.reddit.com/r/HoloLens/comments/8gln5a/hololens_development_these_days/)
+[![ ](Image/1bo819lycl8ka1xc9s99m7xlyfaim5nn.png)](https://www.reddit.com/r/HoloLens/comments/8gln5a/hololens_development_these_days/)
 - [Unity Hub](https://www.reddit.com/r/HoloLens/comments/8gln5a/hololens_development_these_days/)
 - [Faster deployement](https://www.reddit.com/r/HoloLens/comments/7qzm9y/curious_about_alternate_methods_to_deploy_unity/)

@@ -1,6 +1,6 @@
 # Day 4: Let's rob the bank !
-![Lasers Exemple](https://img.staticbg.com/images/upload/2015/06/SKU250813(10).jpg)  
-![Rob The bank](https://img.maximummedia.ie/joe_ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwOlxcXC9cXFwvbWVkaWEtam9lLm1heGltdW1tZWRpYS5pZS5zMy5hbWF6b25hd3MuY29tXFxcL3dwLWNvbnRlbnRcXFwvdXBsb2Fkc1xcXC8yMDE0XFxcLzA0XFxcL3JvYmJlcjIuanBnXCIsXCJ3aWR0aFwiOjc2NyxcImhlaWdodFwiOjQzMSxcImRlZmF1bHRcIjpcImh0dHBzOlxcXC9cXFwvd3d3LmpvZS5pZVxcXC9hc3NldHNcXFwvaW1hZ2VzXFxcL2pvZVxcXC9uby1pbWFnZS5wbmc_dj01XCJ9IiwiaGFzaCI6IjQzMWEyNzY2ZTlkNjg1NzQxMDNiNTIzZTFiZGI2ODcyYWJiNjc0NWIifQ==/robber2.jpg)
+![Lasers](Image/Laser.jpg)
+![Rob The bank](Image/819z22hko0ml7aongm41fl0592xzbggl.jpg)
 
 
 
@@ -9,4 +9,4 @@ Use the Hololens Toolkit learned in the previous exercise to access the mesh gen
 From the linked project, allow Unity to display some lasers in the scene glue to the wall.  
 Allow the user to open a menu, from hand movements, to select thief hacking tools.  
 
-![WIP](https://camo.githubusercontent.com/d22d5c96fcd38212a83e9140e95c149ad8b8c664/68747470733a2f2f696d6167652e6672656570696b2e636f6d2f667265652d766563746f722f67656f6d65747269632d6261636b67726f756e642d776974682d746578742d6f662d636f6d696e672d736f6f6e5f313031372d353036392e6a7067)
+![WIP](Image/91m8gdzsuecglckdn8sg87i1zp2a9fn6.png)

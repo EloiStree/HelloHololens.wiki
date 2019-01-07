@@ -1,5 +1,5 @@
 # Hello Hololens for Video Game industry
-![Game Example of Hololens](https://cdn.pocket-lint.com/r/s/970x/assets/images/135527-games-news-microsoft-hololens-gets-3-000-price-and-project-x-ray-mixed-reality-game-revealed-image1-eyx1t8BLf2.png)
+![Game Example of Hololens](Image/06oy4giku0b5xieyxdx7rhsfz398kkp1.png)
 **Subject:**  The "Hello Hololens" workshop for Unity is a introduction to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
 
 **Objective:**  
@@ -110,17 +110,17 @@ The small Belgian economy in the video game industry is growing slowly but surel
 
 # The team
 ## Alexis Paternostre / Organizer
-![Alexis Photo](Image/Alexis_Paternostre.jpeg)    
+![Alexis Photo](Image/zr5u772vv60z9k84jz0dg2slmlz25vlg.jpeg)    
  [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)  
 ## Alexandre Wyns / Game Designer
-![Alexandre Photo](Image/Alexandre_Wyns.jpeg)  
+![Alexandre Photo](Image/aml3c62rknfuindlcox8xyv2k1c7yl5n.jpeg)  
  [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)  
 ## Éloi Strée / Unity & XR Expert
-![Eloi Photo](Image/Eloi_Stree.jpeg)   
+![Eloi Photo](Image/pbvs5bmj5l3j6j94i3gdjpkkrnbozpyx.jpeg)   
  [Website](https://eloistree.com) - [LinkedIn](https://www.linkedin.com/in/eloistree/)
 
 # Where & When
-![](Image/WorkshopMIC_Map.png)
+![ ](Image/klx1hx0n7luxasrasufzb9apbat67gyb.png)
 Microsoft Innovation Center Brussels, Rue Montoyer, 1000 Bruxelles  
  8-12th April 2019
 

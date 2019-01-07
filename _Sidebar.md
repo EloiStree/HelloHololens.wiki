@@ -32,5 +32,5 @@ Section of the workshop in development
 
 ---------------
 ## Thanks to MIC Brussels
-![Logo MIC](http://www.mic-brussels.be/app/themes/micbrussels/assets/img/layout/logo_mic.png)
+![Logo MIC](Image/fdikvvbkpp5tnsz5zgchxxk4e3y0fxcf.png)
 *This workshop is requested by the Microsoft Innovation Center Brussels*
