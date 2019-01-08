@@ -14,6 +14,10 @@
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
 
+## To download
+- [Unity Hub](https://unity3d.com/fr/get-unity/download)
+  - [Unity 2017.4 LTS](https://unity3d.com/fr/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
+- [Hololens Toolkit](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases)
 -------------
 ## Work in progress
 Section of the workshop in development
