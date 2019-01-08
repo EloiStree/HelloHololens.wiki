@@ -34,3 +34,8 @@ Section of the workshop in development
 ## Thanks to MIC Brussels
 ![Logo MIC](Image/fdikvvbkpp5tnsz5zgchxxk4e3y0fxcf.png)
 *This workshop is requested by the Microsoft Innovation Center Brussels*
+
+---------------
+# Draft notes
+_Note I am taking during the construction of this workshop_
+- [ ] [Week 1](DraftNoteWeek1)
