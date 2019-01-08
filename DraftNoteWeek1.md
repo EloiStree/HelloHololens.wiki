@@ -2,5 +2,8 @@
 - Official web site: https://www.microsoft.com/en-us/hololens
 - Toolkit: https://github.com/Microsoft/MixedRealityToolkit-Unity
   - Clone: https://github.com/Microsoft/MixedRealityToolkit-Unity.git
+  - Releaseߘ: https://github.com/Microsoft/MixedRealityToolkit-Unity/releases
   - Wiki: https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki
   - Slack: https://holodevelopers.slack.com/
+  - Good pages:
+    - Startߘ https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/master/GettingStarted.md
