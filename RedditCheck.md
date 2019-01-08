@@ -26,7 +26,7 @@
 - [See through boddy with echography](https://youtu.be/zI8S49qpiOs)
 - [Room detection :)](https://youtu.be/D4wcDgC-k2I)
 
-## Leaned 
+## Learned 
 - [Now you can power while using](https://www.reddit.com/r/HoloLens/comments/9xpk9c/one_of_the_best_use_cases_ive_found_for_hololens/e9upls1/)
 - [Can we use it as Desktop ? -> Remove or no](https://www.reddit.com/r/HoloLens/comments/9pj3xk/can_hololens_be_used_normally_like_normal_windows/)
 
