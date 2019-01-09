@@ -1,0 +1,33 @@
+## Udemy Hololens Course Note
+
+
+### Design
+- Gaze: Whe people are looking
+- Cursor: White point not removable in center of the eyes
+- Air Tap: 
+  - Index up: focus
+  - Index close: click/drag
+- Bloom
+- 3D spacial sound.
+- Keyword recognize / Cortana
+- Spatial Anchor
+- Spatial Mapping
+
+
+## To try
+- Apparently we can ask Cortana tot take a photo
+
+## Cool stuff
+- you can pair device easily
+  - Tap With Us
+  - Keyboard
+  - Mouse ?
+  - Hololens Clicker
+  - Xbox Window Controller (Bluetooth version)
+
+
+------------
+The girl use the Hololens since 3 years.
+And she said: the main issue I encounter, but did not talk about:
+- Time wearing the device
+- Battery life time.
