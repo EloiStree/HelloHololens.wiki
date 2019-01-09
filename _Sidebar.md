@@ -1,4 +1,4 @@
-⚠ Under construction: January ⚠
+⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
 - Day 1: *Serious Game*
