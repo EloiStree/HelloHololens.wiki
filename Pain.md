@@ -23,6 +23,7 @@ _Without moving to much the device to avoid hurting the nose_
 ## 3 hour
 - Pain to the skull head at left and right near the ear
 - Weight start to hurt the head neck.
+- I start to have a big need to remove it. But for the experiment I want to know if I can deal with it.
 
 -----------------------------
 # On the web
