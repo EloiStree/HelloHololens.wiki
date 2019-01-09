@@ -17,6 +17,7 @@
 
 ## Blocked
 - [Pair / Deploy device](https://docs.microsoft.com/en-us/windows/mixed-reality/using-visual-studio#deploying-an-app-over-wi-fi-hololens)
+  - https://youtu.be/ZhoPQguziNg
 
 ## To try
 - Apparently we can ask Cortana tot take a photo
