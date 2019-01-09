@@ -88,3 +88,7 @@
 4. holo1 - "hololens1!"
 
 
+------------------------------
+
+# Spacial Mapping
+- https://docs.microsoft.com/en-us/windows/mixed-reality/spatial-mapping-in-unity
