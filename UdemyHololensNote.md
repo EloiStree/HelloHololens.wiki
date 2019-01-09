@@ -35,3 +35,8 @@ The girl use the Hololens since 3 years.
 And she said: the main issue I encounter, but did not talk about:
 - Time wearing the device
 - Battery life time.
+
+
+------------
+## Note
+- Impossible to use audio headset, due to the position of the hololens near the ear
