@@ -8,6 +8,10 @@
   - Good pages:
     - Startߘ https://github.com/Microsoft/MixedRealityToolkit-Unity/blob/master/GettingStarted.md
 
+## Random Link
+- [What to install for Mixed Reality](https://docs.microsoft.com/en-us/windows/mixed-reality/install-the-tools)
+  - PS: Be Update
+
 ## Tutorial on the web
 ### Youtube ?
 
