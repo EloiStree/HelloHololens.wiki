@@ -21,3 +21,18 @@ _Without moving to much the device to avoid hurting the nose_
 - Eyes start to be tired
 - Sand feeling in the eyes
 
+
+-----------------------------
+# On the web
+## Microsoft health and safety
+> Caution: Discomfort
+You may experience discomfort when using HoloLens. Keep your first few sessions with HoloLens brief, and be sure to take breaks. If you experience discomfort, stop and rest until you feel better. This discomfort might include temporary feelings of nausea, motion sickness, dizziness, disorientation, headache, fatigue, eye strain, or dry eyes. See hololens.com/support/comfort for more information.
+
+Source: https://www.microsoft.com/en-us/hololens/legal/health-and-safety-information
+
+
+
+
+-------------------------
+## To try in the future
+- Using HoloLens in a completely dark environment that keeps you from seeing visual cues with your peripheral vision. 
