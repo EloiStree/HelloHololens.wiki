@@ -42,3 +42,39 @@ And she said: the main issue I encounter, but did not talk about:
 ------------
 ## Note
 - Impossible to use audio headset, due to the position of the hololens near the ear
+
+
+--------------
+#Coding
+## Classic
+### Focus
+ 
+``` cs  
+using HoloToolkit.Unity.InputModule;
+class A: MonoBehabiour, IFocus{...}
+ void OnFocusEnter();
+ void OnFocusExit();  
+```  
+### Click
+
+``` cs  
+using HoloToolkit.Unity.InputModule;
+class A: MonoBehabiour, IInputHandler
+void IInputHandler.OnInputDown(InputEventData eventData)
+void IInputHandler.OnInputUp(InputEventData eventData)
+```  
+### Voice Recognition
+PS: Add SpeechInputSource script to the scene
+``` cs  
+using HoloToolkit.Unity.InputModule;
+class A: MonoBehabiour, ISpeechHandler
+```  
+## Good to know
+### Hand Detected feedback
+_Give a feed back on the cursor out of the game that it is over a object_
+https://www.udemy.com/mixed-reality-with-microsoft-hololens/learn/v4/t/lecture/12976208?start=0
+
+
+
+
+
