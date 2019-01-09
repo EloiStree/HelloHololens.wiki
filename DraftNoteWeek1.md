@@ -87,8 +87,15 @@
 3. Add exception
 4. holo1 - "hololens1!"
 
-
 ------------------------------
 
 # Spacial Mapping
 - https://docs.microsoft.com/en-us/windows/mixed-reality/spatial-mapping-in-unity
+
+_____________________________
+We don't say WMR, we say immersive headset
+
+_____________________________
+Cool intro to MRTK in AltspaceVR
+[![Default Alt](https://img.youtube.com/vi/KwWqV6CZrtU/maxresdefault.jpg)](https://youtu.be/KwWqV6CZrtU)  
+https://youtu.be/KwWqV6CZrtU
