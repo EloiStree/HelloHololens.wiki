@@ -73,6 +73,7 @@ class A: MonoBehabiour, ISpeechHandler { }
      string text = eventData.RecognizedText;
   }
 ```  
+Note: Recognition take 0.5-2 seconds to trigger
 
 ### Spacial audio
 1. Project Setting > Audio > Spatializer Plugin - MS HRTF Spatializer
