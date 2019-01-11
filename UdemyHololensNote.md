@@ -67,8 +67,16 @@ void IInputHandler.OnInputUp(InputEventData eventData)
 PS: Add SpeechInputSource script to the scene
 ``` cs  
 using HoloToolkit.Unity.InputModule;
-class A: MonoBehabiour, ISpeechHandler
+class A: MonoBehabiour, ISpeechHandler { }
+  public void OnSpeechKeywordRecognized(SpeechEventData eventData)
+  {
+     string text = eventData.RecognizedText;
+  }
 ```  
+
+### Spacial audio
+1. Project Setting > Audio > Spatializer Plugin - MS HRTF Spatializer
+2. Add to AudioSource  a AudioEmitter
 ## Good to know
 ### Hand Detected feedback
 _Give a feed back on the cursor out of the game that it is over a object_
