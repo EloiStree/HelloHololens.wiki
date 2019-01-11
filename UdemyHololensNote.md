@@ -77,6 +77,11 @@ class A: MonoBehabiour, ISpeechHandler { }
 ### Spacial audio
 1. Project Setting > Audio > Spatializer Plugin - MS HRTF Spatializer
 2. Add to AudioSource  a AudioEmitter
+
+### Spacial Mapping
+1. Add prefab Spacial Mapping in the scene
+2. Add in the manifest "SpatialPerception"
+
 ## Good to know
 ### Hand Detected feedback
 _Give a feed back on the cursor out of the game that it is over a object_
