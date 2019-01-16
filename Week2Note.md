@@ -4,3 +4,8 @@
 
 ## Performence
 - https://docs.microsoft.com/en-us/windows/mixed-reality/performance-recommendations-for-hololens-apps
+
+
+## Spacial Mapping
+- https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Mapping
+- https://docs.microsoft.com/fr-fr/windows/mixed-reality/spatial-mapping-in-unity
