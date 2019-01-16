@@ -14,6 +14,8 @@
 - https://forums.hololens.com/discussion/7842/how-to-get-3d-points-x-y-z-data-of-spatial-mapping-mesh
 ### Understanding
 - https://docs.microsoft.com/fr-fr/windows/mixed-reality/case-study-expanding-the-spatial-mapping-capabilities-of-hololens
+- Tutorial  https://www.cameronvetter.com/2016/11/16/hololens-tutorial-spatial-mapping/
+- Tutorial https://elbruno.com/2017/04/21/hololens-spatial-understanding-vs-spatial-mapping-and-a-step-by-step-on-how-to-use-it/
 ## Asset store for Hololens
 - https://assetstore.unity.com/packages/vfx/shaders/hololens-shader-pack-89989
 
