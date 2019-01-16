@@ -16,3 +16,11 @@
 - https://docs.microsoft.com/fr-fr/windows/mixed-reality/case-study-expanding-the-spatial-mapping-capabilities-of-hololens
 ## Asset store for Hololens
 - https://assetstore.unity.com/packages/vfx/shaders/hololens-shader-pack-89989
+
+
+### Remote Machine
+- Solution Explorer
+- Click Right on the project
+- Property
+- Debugging
+- Put the IP of the device: 10.100.3.71 for example
