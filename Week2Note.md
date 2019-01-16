@@ -7,5 +7,10 @@
 
 
 ## Spacial Mapping
+![](https://docs.unity3d.com/uploads/Main/spatialmapping_lod.jpg)
 - https://github.com/Microsoft/MixedRealityToolkit-Unity/wiki/Spatial-Mapping
 - https://docs.microsoft.com/fr-fr/windows/mixed-reality/spatial-mapping-in-unity
+- https://docs.unity3d.com/Manual/SpatialMappingRenderer.html
+
+## Asset store for Hololens
+- https://assetstore.unity.com/packages/vfx/shaders/hololens-shader-pack-89989
