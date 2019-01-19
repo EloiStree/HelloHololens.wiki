@@ -53,4 +53,4 @@ _Note I am taking during the construction of this workshop_
 - [Week 1](DraftNoteWeek1)
   - [Tips & Tricks](Week1Tips&Tricks)
 
-- [Move Your a**!](https://docs.google.com/document/d/1RXxxxIJQ1KTahwPGNaAOD80Jd0Vfb1HrU7pAgZcWm3Y/edit?usp=sharing)
+- [Move Your a**!](MoveYourAss)
