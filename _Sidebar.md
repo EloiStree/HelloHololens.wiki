@@ -52,5 +52,6 @@ Section of the workshop in development
 _Note I am taking during the construction of this workshop_
 - [Week 1](DraftNoteWeek1)
   - [Tips & Tricks](Week1Tips&Tricks)
-
+- [Week 2](DraftNoteWeek2)
+- [Week 3](DraftNoteWeek3)
 - [Move Your a**!](MoveYourAss)
