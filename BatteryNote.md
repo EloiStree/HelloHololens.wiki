@@ -9,3 +9,4 @@
 ### Video work simulation
 - Jams Countdown + Youtube Music video+ 3D object
 - 2h30 PM -> 26%
+- 2h39 PM -> 21% (Notification of battery low)
