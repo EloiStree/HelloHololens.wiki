@@ -4,3 +4,5 @@
 - Jam Countdown is going on & let turn the device without battery
 - 0 minutes= 96%
 - 54 minutes: 71%  -> 25%
+- 80 minutes: 56%  -> 40%
+- Compile:
