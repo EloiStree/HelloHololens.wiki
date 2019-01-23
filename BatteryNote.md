@@ -6,3 +6,6 @@
 - 54 minutes: 71%  -> 25%
 - 80 minutes: 56%  -> 40%
 - Compile:
+### Video work simulation
+- Jams Countdown + Youtube Music video+ 3D object
+- 2h30 PM -> 26%
