@@ -1,1 +1,6 @@
 - 24% on USB3 10:30  - 94% at 15:38 = 3H- 70% 
+
+## Stand by
+- Jam Countdown is going on & let turn the device without battery
+- 0 minutes= 96%
+- 54 minutes: 71%  -> 25%
