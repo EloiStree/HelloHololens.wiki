@@ -55,3 +55,6 @@ _Note I am taking during the construction of this workshop_
 - [Week 2](DraftNoteWeek2)
 - [Week 3](DraftNoteWeek3)
 - [Move Your a**!](MoveYourAss)
+
+## Direct Download
+- [HoloToolkit](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2017.4.3.0)
