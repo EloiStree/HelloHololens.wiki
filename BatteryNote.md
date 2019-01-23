@@ -10,3 +10,6 @@
 - Jams Countdown + Youtube Music video+ 3D object
 - 2h30 PM -> 26%
 - 2h39 PM -> 21% (Notification of battery low)
+- 2h48 PM -> 13 % (Freeze UWP app to keep battery)
+- 2h56 PM -> 8%
+- 2h59 PM -> 5%
