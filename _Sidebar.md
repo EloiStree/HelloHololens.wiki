@@ -1,9 +1,11 @@
 ⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
+------------------
 - Before the workshop
   - [Installation](Installation)
   - [Be Ready](BeReady)
+------------------
 - Day 1: *Serious Game*
   - [Information](Day1)
 - Day 2: *Rob The Bank*
@@ -17,6 +19,10 @@
   - [Solution](SolutinoDay4)
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
+
+----------
+- After workshop:
+  - [What now ?](WhatNow)
 
 [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
 ## To download
