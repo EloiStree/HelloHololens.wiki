@@ -1,6 +1,8 @@
 ⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
+- [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
+
 ------------------
 - Before the workshop
   - [Installation](Installation)
@@ -24,7 +26,7 @@
 - After workshop:
   - [What now ?](WhatNow)
 
-[Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
+---------
 ## To download
 - [Unity Hub](https://unity3d.com/fr/get-unity/download)
   - [Unity 2017.4 LTS](https://unity3d.com/fr/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
