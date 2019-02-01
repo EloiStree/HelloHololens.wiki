@@ -27,6 +27,7 @@
   - [What now ?](WhatNow)
 
 ---------
+# Annex
 ## To download
 - [Unity Hub](https://unity3d.com/fr/get-unity/download)
   - [Unity 2017.4 LTS](https://unity3d.com/fr/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
@@ -36,6 +37,8 @@
 ## Buy
 - [Hololens](https://www.microsoft.com/fr-be/hololens/buy)
 - [Window Mixed Reality](https://www.amazon.fr/s/ref=nb_sb_noss?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&url=search-alias%3Dcomputers&field-keywords=windows+mixed+reality&rh=n%3A340858031%2Ck%3Awindows+mixed+reality)
+  - [WMR HP](BuyHP)
+  - [Odyssey](BuyOdyssey)
 -------------
 ## Work in progress
 Section of the workshop in development
