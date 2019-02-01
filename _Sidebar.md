@@ -3,13 +3,13 @@
 - [Introduction](Home)
 - Day 1: *Serious Game*
   - [Information](Day1)
-- Day 2: *My Only Hope*
+- Day 2: *Rob The Bank*
   - [Exercise](Day2)
   - [Solution](WIP)
 - Day 3: *Ready to use*
   - [Exercise](Day3)
   - [Solution](WIP)
-- Day 4: *Rob the bank*
+- Day 4: *Move Your A***
   - [Exercise](Day4)
   - [Solution](WIP)
 - Day 5: *Gaming industry QA*
