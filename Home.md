@@ -6,6 +6,7 @@
 
 **Objective:**  
 Minimum
+- Experiment the Hololens and learn about it
 - Understand the current state of the Hololens 
 - Be able to create a hello world project in Unity for Hololens
 - Have a understanding of the video game industry in Belgium  
@@ -14,7 +15,8 @@ Minimum
 Maxium
 - Have a basic understanding of the Hololens tool kit
 - Have a basic understanding of game design for serious game
-- **Bonus** Learn how to create Universal Window Program for WMR
+- **Bonus**: Learn to code for the Hololens with WMR at home.
+- **Bonus**: Learn how to create Universal Window Program for WMR
 
 ## Is the workshop for you ?
 - Required
@@ -55,8 +57,8 @@ Laurent Grumieux*
 **Subject:**  Your first Hologram in Unity3D  
 **Objective:**  
 - Lecture to learn the basic of Unity3D interfaces (1h)
-- Learn to use the Unity3D interfaces by creating a Star Wars hologram.  
-- Learn to export the hologram as a Hololens application.
+- Learn to use the Unity3D interfaces by creating your first Hologram
+- Learn to configure and build the Unity application on your Hololens
 
 ### About
 Exercise
@@ -69,8 +71,11 @@ Exercise
 ## Day 3:
 **Subject:**  Ready to use  
 **Objectif:**  
-- Lecture about philosophy of Unity3D: VRTK, Unity Store, unitypackage... (1h)
-- Exploration & exercises on the HoloToolKit code.
+- Lecture about philosophy of Unity3D: VRTK, Unity Store, unitypackage... (30 minutes)
+- Demo of the basic of the Mixed Reality Toolkit (30-45 minutes)
+- Exploration & exercise on the HoloToolKit code basic
+- Bonus: Demo of spacial mapping (30-45 minutes)
+- Bonus: Exploration & exercice on the Spacial Mapping
 
 ### About
 Exercise
@@ -80,10 +85,10 @@ Exercise
 ------------------------
 
 ## Day 4:
-**Subjet:**  Let's rob the bank!  
+**Subjet:**  Move your a** !  
 **Objectif:**    
-- Lecture about different XR technologies to track object and people in space (1h)
-- Learn to use the environment around the player in your game.
+- Lecture about different XR technologies to track object, people and space (1h)
+- Create a lasers game based on the spacial mapping around the user.
 
 ### About
 Exercise

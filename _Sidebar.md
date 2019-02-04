@@ -1,21 +1,33 @@
 ⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
+- [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
+
+------------------
+- Before the workshop
+  - [Installation](Installation)
+  - [Be Ready](BeReady)
+------------------
 - Day 1: *Serious Game*
   - [Information](Day1)
-- Day 2: *My Only Hope*
+- Day 2: *Rob The Bank*
   - [Exercise](Day2)
-  - [Solution](WIP)
+  - [Solution](SolutionDay2)
 - Day 3: *Ready to use*
   - [Exercise](Day3)
-  - [Solution](WIP)
-- Day 4: *Rob the bank*
+  - [Solution](SolutionDay3)
+- Day 4: *Move Your A***
   - [Exercise](Day4)
-  - [Solution](WIP)
+  - [Solution](SolutinoDay4)
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
 
-[Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
+----------
+- After workshop:
+  - [What now ?](WhatNow)
+
+---------
+# Annex
 ## To download
 - [Unity Hub](https://unity3d.com/fr/get-unity/download)
   - [Unity 2017.4 LTS](https://unity3d.com/fr/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
@@ -25,6 +37,8 @@
 ## Buy
 - [Hololens](https://www.microsoft.com/fr-be/hololens/buy)
 - [Window Mixed Reality](https://www.amazon.fr/s/ref=nb_sb_noss?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&url=search-alias%3Dcomputers&field-keywords=windows+mixed+reality&rh=n%3A340858031%2Ck%3Awindows+mixed+reality)
+  - [WMR HP](BuyHP)
+  - [Odyssey](BuyOdyssey)
 -------------
 ## Work in progress
 Section of the workshop in development
@@ -54,6 +68,7 @@ _Note I am taking during the construction of this workshop_
   - [Tips & Tricks](Week1Tips&Tricks)
 - [Week 2](DraftNoteWeek2)
 - [Week 3](DraftNoteWeek3)
+- [Week 4](DraftNoteWeek4)
 - [Move Your a**!](MoveYourAss)
 
 ## Direct Download
