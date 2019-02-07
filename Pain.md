@@ -41,7 +41,11 @@ You may experience discomfort when using HoloLens. Keep your first few sessions 
 Source: https://www.microsoft.com/en-us/hololens/legal/health-and-safety-information
 
 
-
+---------------------------
+## General remark
+- After 1 hour if the helmet is not set properly, it kills your nose.
+  - To be properly set the helmet should use inside part of the Hololens to stay on the skull
+  - After hours the skulls will hurt... but less that the nose that is pain sensitive
 
 -------------------------
 ## To try in the future
