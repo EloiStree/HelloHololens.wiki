@@ -50,3 +50,8 @@ Source: https://www.microsoft.com/en-us/hololens/legal/health-and-safety-informa
 -------------------------
 ## To try in the future
 - Using HoloLens in a completely dark environment that keeps you from seeing visual cues with your peripheral vision. 
+
+______________
+## The arms
+Did not experiment enough.
+But keep the arms in the air à 30 cm of the head is a pain after 20 minutes intensive use
