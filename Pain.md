@@ -55,3 +55,9 @@ ______________
 ## The arms
 Did not experiment enough.
 But keep the arms in the air à 30 cm of the head is a pain after 20 minutes intensive use
+
+### What if we keep clicking and holding the arm up ?
+5 minutes start pain in the arm
+15 minutes start pain in the bone of my shoulder
+40 minutes used to a small pain & stop  of the experiment.
+My guest 1h-2h max
