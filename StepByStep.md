@@ -2,7 +2,7 @@
 
 Strong welcome to you that want to learn the secret magic behind the Hololens. Or just experiment it on a short time. 
 
-This step by step is dedicated to introduce the device to developer that have basic of C# and no knowledge of Unity. 
+This step by step is dedicated to introduce the device to developer that have the basic knoweldge of C# and no knowledge of Unity. 
 If you are in this case expect to take 1-3 days to make this workshop. 
 
 If you from the web and Unity don't have secret for you.
@@ -10,14 +10,13 @@ This workshop should take less that 4 hours.
 
 If you fall on this page randomly. I invite you to take knoweldge of what is this workshop, here : [home](home) 
 
-## The Golden Dickbutt
-[![Dickbutt Origin](https://www.dictionary.com/e/wp-content/uploads/2018/07/dickbutt2.jpg)](https://www.dictionary.com/e/memes/dick-butt/)   
-_But was is a dickbutt ?_
 
 # DAY 1
 _Let's start already !_
 ## Installation
  - Update your Window 10 to the lastest version
+   - Do until you are sure to be updated to last version.
+   - If you don't want to update. It can block in the workshop at some points. If you want to hack around finding why. Feel free to don't update.
  - Download Unity Hub ([Here](https://unity3d.com/fr/get-unity/download))
  - Install Unity Hub
    - Install Unity 2018.3.4f1
@@ -53,7 +52,7 @@ _Let's start already !_
   - Last installed SDK
   - Target version 10.0.17763.134
     - Latest release for HoloLens: Windows 10 October 2018 Update (10.0.17763.134) 
-    - Can download [here](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk) ??Check?? 
+    - Can download [here](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk)
   - USB Device
   - Debug 
 - Set Player Setting
@@ -81,8 +80,11 @@ _Using the world to track use in space_
 **Test it! At least watch it:**
 
 #### What is classic Hololens MR ? 
-_Scan the world to interact with it_    
+_Scan the world we interact with_    
 **Test it! At least watch it:**
+
+#### What is XR ?
+_Community trolling about Window Mixed Reality ;)_  
 
 
 #### What the communtiy have already try ?
@@ -90,13 +92,19 @@ _Scan the world to interact with it_
 #### Let's tear it down
 - https://www.youtube.com/watch?v=zuzK3amWFzg
 - [Detail](https://docs.microsoft.com/en-us/windows/mixed-reality/hololens-hardware-details)
+
+#### Where to learn about Unity ?
+- ... Some links
+
 ## Almost ready
 - Go in the "MyFirstHologram" scene
-- If you want some fun import the ["Golden Dickbutt"](#AddLater)
-- Else add a cube or what ever ;)
+- For my part I imported the ["Replicator of SG-1"](https://sketchfab.com/3d-models/replicator-0935ea47f04b4dbdb2a8b367a42d8c00)
+  - Model on ["SketchFab"](https://sketchfab.com/search?features=downloadable&q=star+wars&sort_by=-pertinence&type=models)
+  - Model on ["Google Blocks"](https://poly.google.com/search/star%20wars)
+  - What ever you want ;)
 - Go and select Build in File > Build
 - Create the build in ProjectRoot/Build/MyFirstHologram/ 
-- GO take a tea or a coffee.
+- Go take a tea or a coffee.
 - When it is compile open the visual studio project created
 - Be sure that you target:
   - x86, Debug, USB Device
@@ -104,7 +112,7 @@ _Scan the world to interact with it_
 - On the Hololens unlock the developer mode
   - Bloom > Setting > Update & Security > For Developers > Set On
 
-- ...On your computer unlock the developer mode
+- On your computer [unlock the developer mode](https://www.youtube.com/watch?v=-gnPULqe1MY)
 - Pair the Hololens 
   - Bloom > Setting > Update & Security > For Developers > Pair
   - Launch Visual Studio Build your app for USB or Remote
@@ -118,7 +126,7 @@ _Scan the world to interact with it_
 - Tad aha :) ! You first Dickbutt Hologram.
 
 ## Let's speak about Unity
-_Check that every body has the minium knowedlge of Unity_
+_Check that every body has the minium knowledge of Unity_
 
 ### Overview
 _Let's look around what is Unity_
@@ -131,8 +139,15 @@ _Scripts are not really programmation ;)_
 - ... Simplicity !
 - ... Unity Event ?
 
-### Mesh>Texture>Material>GameObject/Transfomr>Prefab
-_
+### Mesh>Texture>Material>GameObject/Transfom>Prefab
+- ... What is a mesh ?
+- ... What is a texture ?
+- ... What is a material ?
+- ... What is a shader ?
+- ... What is a gameobject ?
+- ... What is a transform ?
+- ... Why we speak about "As easy as a drag & drop" in Unity ?
+- ... What is a prefab ?
 
 # DAY 2
 _Time to code and learn the basic_
@@ -278,20 +293,4 @@ The Hololens can be use outside of game as an
  - HoloToolkit-Unity-2017.4.3.0.unitypackage
  - HoloToolkit-Unity-Examples-2017.4.3.0.unitypackage
  - DickButt Unity Package 
--------------------
-35° Field of View
-Cortana ? Record, Take photo ?
 
-
-
-
-
-
----------------------------
-Hololens & Mixed Reality: The Golden Dickbutt! 
-
-Hololens, Mixed Reality, Adventure, Lasers and ... a golden Dickbutt!
-
-Working on: Hello Hololens & the Golden Dickbutt
-
-- Magic Leap is creating a new boost and a new wave to surf on- Hololens 2 is starting to be whispered- Window Mixed Reality did significant steps for XR- The new Oculus Quest is environment tracked based too- US Army contracted Microsoft for 480$ millions on the HololensWe ask me to make a workshop on this device. I accepted.So let's look around and explore the possibilities and the future.
