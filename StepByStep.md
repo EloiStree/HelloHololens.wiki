@@ -128,26 +128,49 @@ _Community trolling about Window Mixed Reality ;)_
 ## Let's speak about Unity
 _Check that every body has the minium knowledge of Unity_
 
+
 ### Overview
 _Let's look around what is Unity_
+- Object : Inspector
+- Objects : Hierarchy
+- Level : Scene
+- Levels : Project
+- Let's Play : Game
+- Script : Inspector & Visual Studio 
+- Debug : Console
+- Setting : Top Menu
+- Cheat code : Asset store
+- Game : Build & Run
 
-### Your first script
-_Scripts are not really programmation ;)_
-- ... Update ? FPS ?
-- ... Awake? Start ?
-- ... Variable & Inspector ?
-- ... Simplicity !
-- ... Unity Event ?
+
+[See more](FirstStepInUnity)
 
 ### Mesh>Texture>Material>GameObject/Transfom>Prefab
 - ... What is a mesh ?
 - ... What is a texture ?
 - ... What is a material ?
 - ... What is a shader ?
-- ... What is a gameobject ?
-- ... What is a transform ?
+- ... What is a GameObject ?
+- ... What is a Transform ?
+- ... What is a MonoBehaviour ?
 - ... Why we speak about "As easy as a drag & drop" in Unity ?
 - ... What is a prefab ?
+- ... What is a Unitypackage ?
+[See more](FirstAssetInUnity)
+
+
+### Your first script
+_Scripts are not really programmation ;)_
+- ... What is a Drawcall ? FPS ?
+- ... Update ?
+- ... Awake? Start ?
+- ... Scripts vs classic C# ?
+- ... Variable & Inspector ?
+- ... Simplicity !
+- ... Unity Event ? Why not delegate ?
+- ... Game Designer ?   
+[See more](FirstScriptInUnity)
+
 
 # DAY 2
 _Time to code and learn the basic_
