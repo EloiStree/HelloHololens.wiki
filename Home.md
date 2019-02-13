@@ -74,8 +74,6 @@ Exercise
 - Lecture about philosophy of Unity3D: VRTK, Unity Store, unitypackage... (30 minutes)
 - Demo of the basic of the Mixed Reality Toolkit (30-45 minutes)
 - Exploration & exercise on the HoloToolKit code basic
-- Bonus: Demo of spacial mapping (30-45 minutes)
-- Bonus: Exploration & exercice on the Spacial Mapping
 
 ### About
 Exercise
@@ -89,6 +87,7 @@ Exercise
 **Objectif:**    
 - Lecture about different XR technologies to track object, people and space (1h)
 - Create a lasers game based on the spacial mapping around the user.
+- **Bonus**: Create spatial understanding in Unity
 
 ### About
 Exercise
