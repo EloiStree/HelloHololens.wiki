@@ -1,3 +1,10 @@
+# Day 4: Move your a** !
+
+-----------------------------------------
+
+Apparently, Hololens have a 2 meter distances effect that is not fitting the game where you need to avoid laser from close distance.
+
+
 # Day 4: Let's rob the bank !
 ![Lasers](Image/Laser.jpg)
 ![Rob The bank](Image/819z22hko0ml7aongm41fl0592xzbggl.jpg)
