@@ -141,54 +141,60 @@ _Let's look around what is Unity_
 - Setting : Top Menu
 - Cheat code : Asset store
 - Game : Build & Run
-
-
-[See more](FirstStepInUnity)
+[... See more](FirstStepInUnity)
 
 ### Mesh>Texture>Material>GameObject/Transfom>Prefab
-- ... What is a mesh ?
-- ... What is a texture ?
-- ... What is a material ?
-- ... What is a shader ?
-- ... What is a GameObject ?
-- ... What is a Transform ?
-- ... What is a MonoBehaviour ?
-- ... Why we speak about "As easy as a drag & drop" in Unity ?
-- ... What is a prefab ?
-- ... What is a Unitypackage ?
-[See more](FirstAssetInUnity)
+- What is a mesh ?
+- What is a texture ?
+- What is a material ?
+- What is a shader ?
+- What is a GameObject ?
+- What is a Transform ?
+- What is a MonoBehaviour ?
+- Why we speak about "As easy as a drag & drop" in Unity ?
+- What is a prefab ?
+- What is a Unitypackage ?
+[... See more](FirstAssetInUnity)
 
 
 ### Your first script
 _Scripts are not really programmation ;)_
-- ... What is a Drawcall ? FPS ?
-- ... Update ?
-- ... Awake? Start ?
-- ... Scripts vs classic C# ?
-- ... Variable & Inspector ?
-- ... Simplicity !
-- ... Unity Event ? Why not delegate ?
-- ... Game Designer ?   
-[See more](FirstScriptInUnity)
+- What is a Drawcall ? FPS ?
+- Update ?
+- Awake? Start ?
+- Scripts vs classic C# ?
+- Variable & Inspector ?
+- Simplicity !
+- Unity Event ? Why not delegate ?
+- Game Designer ?   
+[... See more](FirstScriptInUnity)
 
 
 # DAY 2
 _Time to code and learn the basic_
 ## Wifi / IP
-1. Boom >Window > Parameter > Wifi > Connect( &  Password)
-2. ... Go Wifi Info > Note the IP
-3. ... Type the IP in your browser
-4. ... Type the ID and Password Required
+1. Bloom > Window > Parameter > Wifi > Connect(& Password)
+2. Go Wifi > Advance info > Note the IP
+3. On the PC browser, type the IP
+4. Submit the ID and the password required
 5. Explore the possibilities :)
-d
-- ... Pair your device to build without cable
-- ... Show your team mate what you see
-- ... Explore remote service of the Hololens
 
+Main Wifi Service:
+- Access to 3D
+- Access to preview
+- Access to device information
+  - GPU
+  - Heat
+  - Process
 
 ## Interaction
-_Ok It is cool. But we want code !_
-_Let's go we are going to make some interaction_
+_Ok It is cool. But we want code !_  
+_Let's go we are going to make some interaction._  
+
+## Download: Exercice scene
+_Drag & Drop is your friend in Unity_
+
+
 
 ## Gaze
 _Never look the dickbutt in the eyees!_
