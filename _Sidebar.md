@@ -10,7 +10,7 @@
 ------------------
 **Introduction**
 - Day 1: *Serious Game*
-  - [Information](Day1)
+  - [Information](Day1)   
 **Let's do it**
 - Day 2: *Rob The Bank*
   - [Exercise](Day2)
@@ -20,7 +20,7 @@
   - [Solution](SolutionDay3)
 - Day 4: *Move Your A***
   - [Exercise](Day4)
-  - [Solution](SolutinoDay4)
+  - [Solution](SolutinoDay4)    
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
