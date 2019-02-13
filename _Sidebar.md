@@ -28,7 +28,7 @@
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
-  - [After the workshop](WhatNow)
+- [After the workshop](WhatNow)
 
 ---------
 # Annex
