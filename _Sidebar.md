@@ -13,6 +13,7 @@
   - [Information](Day1)   
 
 **Let's do it**   
+
 [Step by Step](StepByStep)   
 - Day 2: *Rob The Bank*
   - [Exercise](Day2)
