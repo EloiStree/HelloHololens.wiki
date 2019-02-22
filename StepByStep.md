@@ -180,6 +180,7 @@ _Scripts are not really programmation ;)_
 
 # DAY 2
 _Time to code and learn the basic_
+WIP UDEMY: - https://github.com/EloiStree/HelloHololens/wiki/UdemyHololensNote
 ## Wifi / IP
 1. Bloom > Window > Parameter > Wifi > Connect(& Password)
 2. Go Wifi > Advance info > Note the IP
