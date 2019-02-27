@@ -9,3 +9,10 @@
 
 ## Article
 - [ETR Review](https://www.etr.fr/actualite/6820-hololens-2-microsoft-leve-le-voile.html?fbclid=IwAR3uAUmt9TClCquC9ATmidfe8ee9X9eA0jpgb_tX8PDVFQN68Ld5baZVIZE)
+
+----------------------
+
+## Field of view
+![Real Field of view](http://i63.tinypic.com/k3aaac.jpg)
+Soit 43° en horizontal et 29° en vertical ! 
+[Source](https://www.etr.fr/actualite/6820-hololens-2-microsoft-leve-le-voile.html?fbclid=IwAR3uAUmt9TClCquC9ATmidfe8ee9X9eA0jpgb_tX8PDVFQN68Ld5baZVIZE)
