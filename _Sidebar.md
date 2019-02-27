@@ -61,6 +61,10 @@ Section of the workshop in development
 - [Learn VR *(fr)*](http://eloistree.page.link/vr)
 
 ---------------
+## Hololens 2
+- [What we know about it ?](https://www.facebook.com/VROslo/videos/800221136999217/)
+
+---------------
 ## Thanks to MIC Brussels
 ![Logo MIC](Image/fdikvvbkpp5tnsz5zgchxxk4e3y0fxcf.png)
 *This workshop is requested by the Microsoft Innovation Center Brussels*
