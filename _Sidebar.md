@@ -62,7 +62,7 @@ Section of the workshop in development
 
 ---------------
 ## Hololens 2
-- [What we know about it ?](https://www.facebook.com/VROslo/videos/800221136999217/)
+- [What we know about it ?](WhatWeKnowOfHololens2)
 
 ---------------
 ## Thanks to MIC Brussels
