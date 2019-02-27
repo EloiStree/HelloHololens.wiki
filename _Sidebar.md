@@ -63,6 +63,7 @@ Section of the workshop in development
 ---------------
 ## Hololens 2
 - [What we know about it ?](WhatWeKnowOfHololens2)
+- [New Kinect ?](WhatWeKnowOfTheShrinkKinect)
 
 ---------------
 ## Thanks to MIC Brussels
