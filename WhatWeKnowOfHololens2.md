@@ -5,3 +5,4 @@
 
 ### Good
 - [Review of the Hololens](https://youtu.be/f0RTL_X7r_4)
+- [Review Verge](https://youtu.be/6lxGU66w0NM)
