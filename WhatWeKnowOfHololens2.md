@@ -6,11 +6,12 @@
 ### Good
 - [Review of the Hololens](https://youtu.be/f0RTL_X7r_4)
 - [Review Verge](https://youtu.be/6lxGU66w0NM)
-
+- [React over showcase](https://youtu.be/5wiv0Ru3TxA)
 ## Article
 - [ETR Review](https://www.etr.fr/actualite/6820-hololens-2-microsoft-leve-le-voile.html?fbclid=IwAR3uAUmt9TClCquC9ATmidfe8ee9X9eA0jpgb_tX8PDVFQN68Ld5baZVIZE)
 
 ----------------------
+
 
 ## Field of view
 ![Real Field of view](http://i63.tinypic.com/k3aaac.jpg)    
