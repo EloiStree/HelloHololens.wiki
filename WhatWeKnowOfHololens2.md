@@ -9,7 +9,8 @@
 - [React over showcase](https://youtu.be/5wiv0Ru3TxA)
 ## Article
 - [ETR Review](https://www.etr.fr/actualite/6820-hololens-2-microsoft-leve-le-voile.html?fbclid=IwAR3uAUmt9TClCquC9ATmidfe8ee9X9eA0jpgb_tX8PDVFQN68Ld5baZVIZE)
-
+- Unity Team
+  - [Blog about Unity integration](https://blogs.unity3d.com/2019/02/26/hololens-2-is-coming-what-you-need-to-know/?utm_source=linkedin&utm_medium=social&utm_campaign=community_global_announcement_2019-02-25_xr&utm_content=blog)
 ----------------------
 
 
