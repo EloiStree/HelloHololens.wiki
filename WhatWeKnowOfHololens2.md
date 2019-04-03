@@ -4,6 +4,8 @@
 - Hands tracking is better
 - Finger tracking like Leap Motion
 - Eyes Tracking
+## Cool new
+- Follow me
 
 ## Video Trailer
 - [Fake demo](https://youtu.be/uIHPPtPBgHk)
