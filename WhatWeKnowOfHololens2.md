@@ -5,7 +5,7 @@
 - Finger tracking like Leap Motion
 - Eyes Tracking
 ## Cool new
-- Follow me
+- [Follow me](https://youtu.be/uIHPPtPBgHk?t=117)
 
 ## Video Trailer
 - [Fake demo](https://youtu.be/uIHPPtPBgHk)
