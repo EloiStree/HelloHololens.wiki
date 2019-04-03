@@ -1,4 +1,10 @@
 [ Where to buy it](https://www.microsoft.com/en-IE/hololens)
+
+## Interaction
+- Hands tracking is better
+- Finger tracking like Leap Motion
+- Eyes Tracking
+
 ## Video Trailer
 - [Fake demo](https://youtu.be/uIHPPtPBgHk)
 - [To much trailer](https://www.facebook.com/VROslo/videos/800221136999217/)
