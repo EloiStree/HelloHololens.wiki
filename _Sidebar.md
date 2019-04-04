@@ -10,11 +10,11 @@
 **Let's do it**   
 [Step by Step](StepByStep)   
 - Day 2: *Hello Hololens*
-  - [Exercise](ToDoDay2)
+  - [Exercise](ToDoToday2)
 - Day 3: *Ready to use*
-  - [Exercise](ToDoDay3)
+  - [Exercise](ToDoToday3)
 - Day 4: *Move Your A***
-  - [Exercise](ToDoDay4)
+  - [Exercise](ToDoToday4)
 [Exercice Resources](ExerciceResources)
 
 **Where to go now ?**
