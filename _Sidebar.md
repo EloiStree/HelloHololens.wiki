@@ -15,8 +15,9 @@
   - [Exercise](ToDoToday3)
 - Day 4: *Move Your A***
   - [Exercise](ToDoToday4)   
-[Exercise Resource](ExerciseResource)
-[To download](ToDownload)
+
+[Exercise Resource](ExerciseResource)   
+[To download](ToDownload)   
 
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
