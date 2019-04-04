@@ -2,28 +2,19 @@
 ## Index
 - [Introduction](Home)
 - [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
-
-------------------
-- Before the workshop
-  - [Installation](Installation)
-  - [Be Ready](BeReady)
 ------------------
 **Introduction**
 - Day 1: *Serious Game*
   - [Information](Day1)   
 
 **Let's do it**   
-
 [Step by Step](StepByStep)   
 - Day 2: *Hello Hololens*
   - [Exercise](Day2)
-  - [Solution](SolutionDay2)
 - Day 3: *Ready to use*
   - [Exercise](Day3)
-  - [Solution](SolutionDay3)
 - Day 4: *Move Your A***
   - [Exercise](Day4)
-  - [Solution](SolutinoDay4)    
 
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
