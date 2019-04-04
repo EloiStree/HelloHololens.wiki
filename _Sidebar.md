@@ -15,7 +15,7 @@
 **Let's do it**   
 
 [Step by Step](StepByStep)   
-- Day 2: *Rob The Bank*
+- Day 2: *Hello Hololens*
   - [Exercise](Day2)
   - [Solution](SolutionDay2)
 - Day 3: *Ready to use*
@@ -28,16 +28,21 @@
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
-- [After the workshop](WhatNow)
+- [After the workshop](WhatNow) $£$
 
 ---------
 # Annex
 ## To download
+(On the USB Key 4 participants)
 - [Unity Hub](https://unity3d.com/fr/get-unity/download)
   - [Unity 2017.4 LTS](https://unity3d.com/fr/unity/qa/lts-releases?_ga=2.232366554.476940761.1527617720-289721018.1521153098)
 - [Window 10 SDK (VS)](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk)
 - [Hololens Toolkit](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases)
-
+### Projects
+- Main: XR Input Rewired
+  - V0 Just Laser
+  - V1 Golden Dickbutt
+  - V2 Move your A**Teroids
 ## Buy
 - [Hololens](https://www.microsoft.com/fr-be/hololens/buy)
 - [Window Mixed Reality](https://www.amazon.fr/s/ref=nb_sb_noss?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&url=search-alias%3Dcomputers&field-keywords=windows+mixed+reality&rh=n%3A340858031%2Ck%3Awindows+mixed+reality)
