@@ -1,7 +1,7 @@
 ⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
-- [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-53047376130?aff=ebdssbdestsearch)
+- [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
 
 ------------------
 - Before the workshop
