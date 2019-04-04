@@ -10,11 +10,12 @@
 **Let's do it**   
 [Step by Step](StepByStep)   
 - Day 2: *Hello Hololens*
-  - [Exercise](Day2)
+  - [Exercise](ToDoDay2)
 - Day 3: *Ready to use*
-  - [Exercise](Day3)
+  - [Exercise](ToDoDay3)
 - Day 4: *Move Your A***
-  - [Exercise](Day4)
+  - [Exercise](ToDoDay4)
+[Exercice Resources](ExerciceResources)
 
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
