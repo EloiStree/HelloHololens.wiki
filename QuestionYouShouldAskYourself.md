@@ -74,6 +74,7 @@ Business:
 - Is Hololens a product or a marketing tool ?
 - What are the type of client as product ?
 - What are the type of client as marketing tool ?
+- Is your application dump prove ?
 
 Unity:
 - What is a Unity Package ?
