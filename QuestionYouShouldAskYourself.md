@@ -31,6 +31,7 @@ Basic:
 
 
 Advanced:
+- Can you deal with reload the Unity scene ?
 - Can you track the hands position of the user ?
 - Can you track the hands state of the user ?
 - Can you track space of the environment ?
@@ -38,6 +39,7 @@ Advanced:
 - Can you link your game to Rewired (or alternative facade pattern)?
 - How do we publish UWP application on the store ?
 - How do we publish Hololens application on the store ?
+
 
 Not studied but you should know:
 - Can you use spatial mapping ?
