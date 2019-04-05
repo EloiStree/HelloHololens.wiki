@@ -1,1 +1,0 @@
-- Toolkit is evolving a lot and unity too. Use the same Unity Version and Toolkit version for the workshop.
