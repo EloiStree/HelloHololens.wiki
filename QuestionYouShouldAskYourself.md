@@ -28,7 +28,7 @@ Basic:
 - Can you recovert the 3D mesh scnned from the Hololens ?
 - Can you display spatial mapping ?
 - Can you reset the min camera distance in Unity ?
-
+- Will it works on the platform ?
 
 Advanced:
 - Can you deal with reload the Unity scene ?
