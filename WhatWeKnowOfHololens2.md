@@ -7,6 +7,11 @@
 ## Cool new
 - [Follow me](https://youtu.be/uIHPPtPBgHk?t=117)
 
+To check
+- Puce AI
+- Connection Azure computing
+
+
 ## Video Trailer
 - [Fake demo](https://youtu.be/uIHPPtPBgHk)
 - [To much trailer](https://www.facebook.com/VROslo/videos/800221136999217/)
