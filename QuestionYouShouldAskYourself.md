@@ -75,6 +75,8 @@ Business:
 - What are the type of client as product ?
 - What are the type of client as marketing tool ?
 - Is your application dump prove ?
+- Do you know that: most of what you will code is what you expect and not what they need or want ?
+- Do you know that: you can create silver and golden from a chicken ass if the client need silver... they don't care ?
 
 Unity:
 - What is a Unity Package ?
