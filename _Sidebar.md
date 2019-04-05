@@ -2,6 +2,7 @@
 ## Index
 - [Introduction](Home)
 - [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
+- [Question you should ask](QuestionYouShouldAskYourself)
 ------------------
 **Introduction**
 - Day 1: *Serious Game*
