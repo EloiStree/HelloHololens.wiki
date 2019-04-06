@@ -66,17 +66,18 @@ Game industry:
 - What is the difference between a prototype, a MVP, a alpha, a product and a release ?
 - Can we make money of a prototype ?
 - Can we make money of a not released game ?
+- Do you know why most application created on Hololens are not on the store ?
 
 Business:
 - What is a value canvas ?
-- What is a custumer segment ?
-- Why it is important ot understand custumer segment with Hololens ?
+- What is a customer segment ?
+- Why it is important to understand customer segment with Hololens ?
 - Is Hololens a product or a marketing tool ?
-- What are the type of client as product ?
-- What are the type of client as marketing tool ?
-- Is your application dump prove ?
+- What are the type of client as product for Hololens ?
+- What are the type of client as marketing tool for Hololens?
+- Is your application dumb prove ?
 - Do you know that: most of what you will code is what you expect and not what they need or want ?
-- Do you know that: you can create silver and golden from a chicken ass if the client need silver... they don't care ?
+- Do you know that: you can create silver and golden from a chicken ass if the client need silver... they don't care of the gold?
 
 Unity:
 - What is a Unity Package ?
@@ -89,7 +90,9 @@ Performance:
 - I am new, where can I learn about Unity performance ?
 - What is GPU instancing ? 
 - What is Drawcall ?
+- What are the technique to reduce drawcall ?
 - What is the difference between a GPU & CPU ?
+- How many triangle the Hololens can support ?
   
 
 Technical:
