@@ -112,10 +112,7 @@ The small Belgian economy in the video game industry is growing slowly but surel
 | Alexis Paternostre / Organizer  | Alexandre Wyns / Game Designer  |  Éloi Strée / Unity & XR Expert | 
 |:-:|:-:|:-:|
 | 
-![Alexis Photo](Image/zr5u772vv60z9k84jz0dg2slmlz25vlg.jpeg)    
- [LinkedIn](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be)    | ![Alexandre Photo](Image/aml3c62rknfuindlcox8xyv2k1c7yl5n.jpeg)  
- [LinkedIn](https://www.linkedin.com/in/wynsalexandre/)    |  ![Eloi Photo](Image/pbvs5bmj5l3j6j94i3gdjpkkrnbozpyx.jpeg)   
- [Website](https://eloistree.com) - [LinkedIn](https://www.linkedin.com/in/eloistree/) | 
+[![Alexis Photo](Image/zr5u772vv60z9k84jz0dg2slmlz25vlg.jpeg)](https://www.linkedin.com/in/alexis-paternostre-7b2bb481/?originalSubdomain=be) | [![Alexandre Photo](Image/aml3c62rknfuindlcox8xyv2k1c7yl5n.jpeg)](https://www.linkedin.com/in/wynsalexandre/)    |  [![Eloi Photo](Image/pbvs5bmj5l3j6j94i3gdjpkkrnbozpyx.jpeg)](https://www.linkedin.com/in/eloistree/) | 
 
 
 
