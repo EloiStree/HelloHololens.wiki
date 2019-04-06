@@ -123,6 +123,3 @@ The small Belgian economy in the video game industry is growing slowly but surel
 ![ ](Image/klx1hx0n7luxasrasufzb9apbat67gyb.png)
 Microsoft Innovation Center Brussels, Rue Montoyer, 1000 Bruxelles  
  8-12th April 2019
-
-Find the EventBrite description & tickets, here:  
-(Incoming)
