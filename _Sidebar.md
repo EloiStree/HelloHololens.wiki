@@ -28,7 +28,7 @@
 
 --------
 ### Projects
-- Main: XR Input Rewired
+- [First try with Hololens](FirstTry_HelloHololens)
 - Move Your Ass
   - Start Pitch: 
   - End GCD: 
