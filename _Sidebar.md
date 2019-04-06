@@ -49,6 +49,7 @@
   - [Hololens Hand Tracking](HololensHandsTracking)
   - [IsInFieldOfView](HololensIsInFieldOfView)
   - [Morse Detector*](MorseDetector)
+- [Hololens Scan](HoloScans)
 
 ## Hololens 2
 - [What we know about it ?](WhatWeKnowOfHololens2)
