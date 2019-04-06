@@ -30,8 +30,8 @@
 ### Projects
 - [First try with Hololens](FirstTry_HelloHololens)
 - Move Your Ass
-  - Start Pitch: 
-  - End GCD: 
+  - [Start Pitch](MoveYourAssPitch) 
+  - End GCD
   - V0 [Just Laser](MoveYourAss_JustLaser)
      - P: [Just lasers](Package_JustLaser)
   - V1 [Golden Dickbutt](MoveYourAss_GoldenDickbutt)
