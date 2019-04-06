@@ -48,6 +48,7 @@
   - [Frontal Camera Display](FrontalCameraDisplay)
   - [Hololens Hand Tracking](HololensHandsTracking)
   - [IsInFieldOfView](HololensIsInFieldOfView)
+  - [Morse Detector*](https://gitlab.com/eloistree/2018_10_15_morsedetector)
 
 ## Hololens 2
 - [What we know about it ?](WhatWeKnowOfHololens2)
