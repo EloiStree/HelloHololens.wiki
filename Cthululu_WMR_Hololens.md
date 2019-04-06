@@ -7,3 +7,9 @@ https://youtu.be/NK_L5sAL07Y?t=10
 # Version
 - [Window Mixed Reality](https://gitlab.com/eloistree/2019_03_17_VoilaCeQuiVaSePasser/tree/WindowMixedRealityVersion)
 - [Hololens](https://gitlab.com/eloistree/2019_03_17_VoilaCeQuiVaSePasser/tree/TryToMakeHololensVersion)
+
+
+------------
+## Try to make a Hololens version
+[![Default Alt](https://img.youtube.com/vi/hmhFWrmNmEg/maxresdefault.jpg)](https://youtu.be/hmhFWrmNmEg)  
+https://youtu.be/hmhFWrmNmEg
