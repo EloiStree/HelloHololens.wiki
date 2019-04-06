@@ -39,8 +39,7 @@
   - V3 [XR Input to Rewired](MoveYourAss_XRInputToRewired)
      - [Example](MoveYourAss_XRInputToRewired_HololensExample)
 - Cthululu
-  - V [Window Mixed Reality](Cthululu_WMR)
-  - V [Hololens Try](Cthululu_Hololens) 
+  - V [Window Mixed Reality](Cthululu_WMR_Hololens)
 - UWP
   - [Jams Countdown](JamsCountdown)
 - Tool: 
