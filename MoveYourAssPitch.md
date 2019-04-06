@@ -1,0 +1,1 @@
+Pitch [as PDF](https://github.com/EloiStree/HelloHololens/wiki/PDF/Pocket Coach_MoveYourAss.pdf) [Goolde Doc](https://docs.google.com/document/d/1RXxxxIJQ1KTahwPGNaAOD80Jd0Vfb1HrU7pAgZcWm3Y/edit?usp=sharing)
