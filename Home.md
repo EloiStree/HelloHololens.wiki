@@ -56,15 +56,13 @@ Laurent Grumieux*
 ## Day 2:
 **Subject:**  Your first Hologram in Unity3D  
 **Objective:**  
+- Learn to configure and build the Unity application on your Hololens
 - Lecture to learn the basic of Unity3D interfaces (1h)
 - Learn to use the Unity3D interfaces by creating your first Hologram
-- Learn to configure and build the Unity application on your Hololens
 
 ### About
 Exercise
-  - [Introduction](Day2)
-  - [Solution](WIP)  
-
+  - [Introduction](ToDoToday2)
 
 ------------------------
 
@@ -74,25 +72,24 @@ Exercise
 - Lecture about philosophy of Unity3D: VRTK, Unity Store, unitypackage... (30 minutes)
 - Demo of the basic of the Mixed Reality Toolkit (30-45 minutes)
 - Exploration & exercise on the HoloToolKit code basic
+- Link the Hololens input to Rewired
 
 ### About
 Exercise
-  - [Introduction](Day3)
-  - [Solution](WIP)  
+  - [Introduction](ToDoToday3)
 
 ------------------------
 
 ## Day 4:
-**Subjet:**  Move your a** !  
+**Subjet:**  Move your... a**teroids !  
 **Objectif:**    
-- Lecture about different XR technologies to track object, people and space (1h)
-- Create a lasers game based on the spacial mapping around the user.
-- **Bonus**: Create spatial understanding in Unity
+- Create a game based on ready to use unity package
+- Learn about performance technique and Hololens  
+- Learn more about Mixed Reality toolkit
 
 ### About
 Exercise
-  - [Introduction](Day4)
-  - [Solution](WIP)  
+  - [Introduction](ToDoToday4)
 
 ------------------------
 
@@ -102,9 +99,6 @@ Exercise
 - Learn about the game industry
 - Answer participants questions 
 - Learn about possibilities in Belgium industry
-  - Based on Alexander Wyns past
-  - Based on Eloi Strée past
-  - Based on companies co-existing in Belgium   
 
 ### About
 The Belgium video game industry is not an easy road...  
