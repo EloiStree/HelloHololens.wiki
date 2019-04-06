@@ -24,7 +24,6 @@
 **Where to go now ?**
 - Day 5: *Gaming industry QA*
   - [Register question(s)](https://github.com/EloiStree/2018_11_18_HelloHololens/issues/new?title=Question:_Feel_free_to_ask_any_questions)
-- [After the workshop](WhatNow) $$$
 
 --------
 ### Projects
@@ -35,15 +34,17 @@
 - Tool: 
   - Hololens Field of View
   - Frontal Camera Display
+
+## Hololens 2
+- [What we know about it ?](WhatWeKnowOfHololens2)
+- [New Kinect ?](WhatWeKnowOfTheShrinkKinect)
+
 ## Buy
 - [Hololens](https://www.microsoft.com/fr-be/hololens/buy)
 - [Window Mixed Reality](https://www.amazon.fr/s/ref=nb_sb_noss?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&url=search-alias%3Dcomputers&field-keywords=windows+mixed+reality&rh=n%3A340858031%2Ck%3Awindows+mixed+reality)
   - [WMR HP](BuyHP)
   - [Odyssey](BuyOdyssey)
----------------
-## Hololens 2
-- [What we know about it ?](WhatWeKnowOfHololens2)
-- [New Kinect ?](WhatWeKnowOfTheShrinkKinect)
+
 ---------------
 ## External Annex
 - [Learn Unity *(fr)*](http://eloistree.page.link/unity)
@@ -60,6 +61,7 @@ Section of the workshop in development
 - [Reviews](Reviews) $$$
 - [UWP](UWP) $$$
 - [Holo & Unity](Holo2Unity) $$$
+- [After the workshop](WhatNow) $$$
 
 
 ---------------
