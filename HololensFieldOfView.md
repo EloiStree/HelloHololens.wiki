@@ -5,6 +5,10 @@ Code Access: https://gitlab.com/eloistree/2019_02_19_hololensfieldofview/
 
 __________________
 ## Other unfinished try
+### V1 Manual
+[![Default Alt](https://img.youtube.com/vi/xG-sN3kfKL4/maxresdefault.jpg)](https://youtu.be/xG-sN3kfKL4)  
+https://youtu.be/xG-sN3kfKL4
+### V2 With controller
 [![Default Alt](https://img.youtube.com/vi/3BtYJSlzYOU/maxresdefault.jpg)](https://youtu.be/3BtYJSlzYOU)  
 https://youtu.be/3BtYJSlzYOU   
 Code access: https://gitlab.com/eloistree/2018_01_15_fieldofviewarvr  
