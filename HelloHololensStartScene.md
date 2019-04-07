@@ -50,3 +50,20 @@ _Add spaceship engine sound to the spaceship model_
 _Just for fun, add the spacial mapping to see the environment_
 1. Add prefab Spacial Mapping in the scene
 2. Add in the manifest "SpatialPerception"
+
+### Near clip
+_Want to see object at near distance ?_
+1. Go on the object MixedRealityCameraParent > MixedRealityCamera
+2. Find the script MixedReality Camera Manager
+3. Change "Near Clip" from 0.85 to 0.10
+*Warning:* Hololens is not design for near distance.
+
+### Add World Canvas 
+_With MRTL the Canvas are directly usable :)_
+1. Add Canvas in the scene
+2. Change the Canvas to "World"
+3. Add Slider in the Canvas
+4. Add Button in the Canvas
+5. Add a IFocusable on the Button to change slider value when focus
+*Learn more:* [Unity UI](https://unity3d.com/learn/tutorials/s/user-interface-ui)
+
