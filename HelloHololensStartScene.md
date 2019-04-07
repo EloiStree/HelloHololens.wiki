@@ -64,6 +64,39 @@ _With MRTL the Canvas are directly usable :)_
 2. Change the Canvas to "World"
 3. Add Slider in the Canvas
 4. Add Button in the Canvas
-5. Add a IFocusable on the Button to change slider value when focus
+5. Add a IFocusable on the Button to change slider value when focus   
 *Learn more:* [Unity UI](https://unity3d.com/learn/tutorials/s/user-interface-ui)
 
+``` cs
+public class LevelManagerBasedOnFocus : MonoBehaviour, IFocusable
+{
+    public Slider m_levelSlider;
+    public int levelToAdd=5;
+    public bool m_isFocused;
+    public void OnFocusEnter()
+    {
+        m_isFocused = true;
+    }
+    public void OnFocusExit()
+    {
+        m_isFocused = false;
+    }
+    void Start()
+    {
+        InvokeRepeating("CheckToAddLevel", 0, 1);
+    }
+    void CheckToAddLevel()
+    {
+        if (m_isFocused)
+        {
+            AddLevel(levelToAdd);
+
+        }
+
+    }
+    public  void AddLevel(int levelToAdd)
+    {
+        m_levelSlider.value += levelToAdd;
+    }
+}
+```  
