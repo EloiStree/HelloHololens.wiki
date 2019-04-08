@@ -1,4 +1,4 @@
-⚠ This workshop is under construction. It can will change a lot during the January month. ⚠
+⚠ This workshop is under construction. (First Version) ⚠
 
 # Hello Hololens for Video Game industry
 ![Game Example of Hololens](Image/06oy4giku0b5xieyxdx7rhsfz398kkp1.png)
