@@ -21,8 +21,7 @@
   - [Custom Rewired](CustomRewired)
 - Day 4: *Move Your A***
   - [Exercise](ToDoToday4)   
-- [Project: Start](ProjectStart)
-- [Project: Solution]
+- [Project: Start & Solution](ProjectStartAndSolution)
 
 [Exercise Resource](ExerciseResource)   
 [To download](ToDownload)   
