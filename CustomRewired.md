@@ -4,7 +4,7 @@
 ## Endure over time 
 _The tools you are using change every 2-6 months. A way to avoid breaking your project is to linked it to a facade. Rewired is a very good one._  
 
-Version: [2018](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2017.4.3.0-Refresh) - [V2 Beta](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2.0.0-Beta2-ReleaseCandidate)    
+Example, MRTK Version: [2018](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2017.4.3.0-Refresh) - [V2 Beta](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2.0.0-Beta2-ReleaseCandidate)    
 "PLEASE NOTE: This release is a significant breaking change from Mixed Reality Toolkit 2018.9.0 (released 2018/10/31) and all HoloToolkit releases."
 
 ## Simulation
