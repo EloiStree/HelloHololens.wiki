@@ -21,6 +21,8 @@
   - [Custom Rewired](CustomRewired)
 - Day 4: *Move Your A***
   - [Exercise](ToDoToday4)   
+- [Project: Start](ProjectStart)
+- [Project: Solution]
 
 [Exercise Resource](ExerciseResource)   
 [To download](ToDownload)   
@@ -41,7 +43,8 @@
   - V2 [Move your A**Teroids](MoveYourAss_Asteroids)
     - P: [One Mesh Asteroids](Package_OneMeshAsteroids)
   - V3 [XR Input to Rewired](MoveYourAss_XRInputToRewired)
-     - [Example](MoveYourAss_XRInputToRewired_HololensExample)
+     - [Example Hololens](MoveYourAss_XRInputToRewired_HololensExample)
+     - [Example Oculus Go](MoveYourAss_XRInputToRewired_OculusGoExample)
 - Cthululu
   - V [Window Mixed Reality](Cthululu_WMR_Hololens)
 - UWP
