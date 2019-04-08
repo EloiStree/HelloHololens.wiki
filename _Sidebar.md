@@ -1,12 +1,12 @@
 ⚠ Under construction ⚠
 **MIC Objective:**
 - Learn the first step of using Hololens
-- Introduction to Unity3D
-- Give the will to create game after the workshop
+- Introduction to Unity3D for serious game
+- Give the will to create game with MR after the workshop
 
 **My Objective:**
 - Guess what will look like the 4-8 years technologies.
-- Share what had been learned to the community
+- Learn the limitation of Hololens for my future clients
 - Have fun with Hololens
 
 
