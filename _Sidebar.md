@@ -17,13 +17,13 @@
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 ------------------
 **Let's do it**   
-[Step by Step](StepByStep)   
 - Day 2: *Hello Hololens*
   - [Exercise](ToDoToday2)
+  - [Step by Step](StepByStep)   
+  - [First Scene](HelloHololensStartScene)
   - [While installing](WhileItInstall)
     - [TearDown](TearDown)
     - [Reddit](RedditCheck)
-  - [First Scene](HelloHololensStartScene)
 - Day 3: *Ready to use*
   - [Exercise](ToDoToday3)
   - [Hands Tracking](HoloHandsTracking)
