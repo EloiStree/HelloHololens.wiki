@@ -97,7 +97,7 @@
 -------------
 ## Work in progress
 Section of the workshop in development
-- [Where to start](LearnFromOthers) $$$
+- [Learn From Others](LearnFromOthers) $$$
 - [Games](Games) $$$
 - [Applications](Applications) $$$
 - [Daily Users ?](DailyUsers) $$$
