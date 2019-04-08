@@ -96,15 +96,16 @@
 
 -------------
 ## Work in progress
+⚠ Incomplete: Next to work on ⚠
 Section of the workshop in development
-- [Learn From Others](LearnFromOthers) $$$
-- [Games](Games) $$$
-- [Applications](Applications) $$$
-- [Daily Users ?](DailyUsers) $$$
-- [Reviews](Reviews) $$$
-- [UWP](UWP) $$$
-- [Holo & Unity](Holo2Unity) $$$
-- [After the workshop](WhatNow) $$$
+- [Learn From Others](LearnFromOthers)
+- [Games](Games) 
+- [Applications](Applications) 
+- [Daily Users ?](DailyUsers) 
+- [Reviews](Reviews) 
+- [UWP](UWP) 
+- [Holo & Unity](Holo2Unity) 
+- [After the workshop](WhatNow) 
 
 
 ---------------
