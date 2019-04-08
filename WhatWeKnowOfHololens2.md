@@ -28,7 +28,9 @@ To check
 - Unity Team
   - [Blog about Unity integration](https://blogs.unity3d.com/2019/02/26/hololens-2-is-coming-what-you-need-to-know/?utm_source=linkedin&utm_medium=social&utm_campaign=community_global_announcement_2019-02-25_xr&utm_content=blog)
 ----------------------
-
+## Hand tracking
+### Vive Focus
+Video: [1](https://www.linkedin.com/feed/update/urn:li:ugcPost:6518635143576547329)
 
 ## Field of view
 ![Real Field of view](http://i63.tinypic.com/k3aaac.jpg)    
