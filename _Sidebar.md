@@ -78,6 +78,12 @@
   - [WMR HP](BuyHP)
   - [Odyssey](BuyOdyssey)
 
+--------------
+
+## Playlist
+- [Reddit 2018](RedditCheck)
+- [Hololens 1](Hololens1)
+- [Hololens 2](Hololens2)
 ---------------
 ## What next ?
 - [Learn Unity](LearnUnity)
