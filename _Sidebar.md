@@ -1,4 +1,9 @@
 ⚠ Under construction ⚠
+**MIC Objective:**
+- Learn the first step of using Hololens
+- Introduction to Unity3D
+- Give the will to create game after the workshop
+
 ## Index
 - [Introduction](Home)
 - [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
