@@ -1,3 +1,11 @@
+## In short
+-  +- 10% every 20 minutes  
+- <21% Warning received
+- <13% Leave app randomly for battery
+
+============================================
+# Experiment
+## Reload
 - 24% on USB3 10:30  - 94% at 15:38 = 3H- 70% 
 
 ## Stand by
