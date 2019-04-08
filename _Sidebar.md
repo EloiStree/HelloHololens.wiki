@@ -4,6 +4,12 @@
 - Introduction to Unity3D
 - Give the will to create game after the workshop
 
+**My Objective:**
+- Guess what will look like the 4-8 years technologies.
+- Have fun with Hololens
+- Share what have been learned
+
+
 ## Index
 - [Introduction](Home)
 - [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
