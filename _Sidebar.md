@@ -96,8 +96,7 @@
 
 -------------
 ## Work in progress
-⚠ Incomplete: Next to work on ⚠
-Section of the workshop in development
+⚠ Incomplete ⚠
 - [Learn From Others](LearnFromOthers)
 - [Games](Games) 
 - [Applications](Applications) 
