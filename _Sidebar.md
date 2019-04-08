@@ -6,8 +6,8 @@
 
 **My Objective:**
 - Guess what will look like the 4-8 years technologies.
+- Share what had been learned to the community
 - Have fun with Hololens
-- Share what have been learned
 
 
 ## Index
