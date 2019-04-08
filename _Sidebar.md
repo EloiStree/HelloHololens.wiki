@@ -104,7 +104,7 @@
 - [Reviews](Reviews) 
 - [UWP](UWP) 
 - [Holo & Unity](Holo2Unity) 
-- [Military & Hololens](MilitaryAndHololens)
+- [Army & Hololens](ArmyAndHololens)
 - [After the workshop](WhatNow) 
 
 
