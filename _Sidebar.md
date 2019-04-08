@@ -34,7 +34,7 @@
   - [Exercise](ToDoToday4)   
   - [Performance](PerformanceTipAndTrick)
 
-- [Project: Start & Solution](ProjectStartAndSolution)   
+- [Project: Exercise & Solution](ProjectExerciceAndSolution)   
 
 [To download](ToDownload)   
 
