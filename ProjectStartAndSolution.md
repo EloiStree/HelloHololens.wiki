@@ -1,5 +1,6 @@
-Start Project: 
+Start Project:   
 - [Example](MoveYourAss_XRInputToRewired)
-Solutions:
+
+Solutions:   
 - [Hololens](MoveYourAss_XRInputToRewired_HololensExample)
 - [Oculus Go](MoveYourAss_XRInputToRewired_OculusGoExample)
