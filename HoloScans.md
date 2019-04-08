@@ -1,0 +1,3 @@
+- [MIC Mons](https://sketchfab.com/3d-models/mic-mons-room-scanned-by-hololens-1-63f91d2302234695a29b37da315fc04b)
+- [Room](https://sketchfab.com/3d-models/space-catcher-edit2-0c5a4a8dcb214da0866a5558e817593a)
+- [Corridor](https://sketchfab.com/3d-models/ts-hololens-data-c06032f831b349dcb0c3eb0b0ffb5fe4)
