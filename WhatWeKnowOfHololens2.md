@@ -31,6 +31,9 @@ To check
 ## Hand tracking
 ### Vive Focus
 Video: [1](https://www.linkedin.com/feed/update/urn:li:ugcPost:6518635143576547329)
+### Leap Motion
+[![Default Alt](https://img.youtube.com/vi/_d6KuiuteIA/_maxresdefault.jpg)](https://www.youtube.com/watch?v=_d6KuiuteIA)  
+https://www.youtube.com/watch?v=_d6KuiuteIA
 
 ## Field of view
 ![Real Field of view](http://i63.tinypic.com/k3aaac.jpg)    
