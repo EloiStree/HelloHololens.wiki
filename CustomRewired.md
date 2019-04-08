@@ -15,8 +15,8 @@ _Allows the application to work on several platform_
 _It takes 2 x 10 minutes to compile application for Hololens! Build a simulator allows you to try your code in 20s instead of 20 minutes (Except when you try it to be sure everything is allright)._
 
 ## Price
-_A price of 40€ is expensive for new users on Unity._  
-_But pays 40€ to avoid losing days of work at 500€ per day._   
+_A price of 40€ is expensive for new users on Unity,_  
+_but pays 40€ to avoid losing days of work at 500€ per day._   
 
 # Example
 ## With User Interface
