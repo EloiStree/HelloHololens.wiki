@@ -17,6 +17,8 @@
   - [First Scene](HelloHololensStartScene)
 - Day 3: *Ready to use*
   - [Exercise](ToDoToday3)
+  - [Hands Tracking](HoloHandsTracking)
+  - [Custom Rewired](CustomRewired)
 - Day 4: *Move Your A***
   - [Exercise](ToDoToday4)   
 
