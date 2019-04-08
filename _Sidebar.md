@@ -1,15 +1,10 @@
 ⚠ Under construction ⚠
 ## Index
 - [Introduction](Home)
-- [Register to the workshop](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
+- [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
 - [Question you should ask](QuestionYouShouldAskYourself)
-- [Screenshot Album](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
+- [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 ------------------
-**Introduction**
-- Day 1: *Serious Game*
-  - [GD Reminder](GameDesignReminder)
-  - [Business](BusinessReminder)   
-
 **Let's do it**   
 [Step by Step](StepByStep)   
 - Day 2: *Hello Hololens*
