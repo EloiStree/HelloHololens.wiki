@@ -33,8 +33,9 @@ To check
 Video: [1](https://www.linkedin.com/feed/update/urn:li:ugcPost:6518635143576547329)
 ### Leap Motion
 [![Default Alt](https://img.youtube.com/vi/_d6KuiuteIA/maxresdefault.jpg)](https://www.youtube.com/watch?v=_d6KuiuteIA)  
-https://www.youtube.com/watch?v=_d6KuiuteIA
-What Holo hands could look like ?
+https://www.youtube.com/watch?v=_d6KuiuteIA  
+
+What Holo hands could look like ?  
 [![Default Alt](https://img.youtube.com/vi/rnlCGw-0R8g/maxresdefault.jpg)](https://youtu.be/rnlCGw-0R8g)  
 https://youtu.be/rnlCGw-0R8g
 
