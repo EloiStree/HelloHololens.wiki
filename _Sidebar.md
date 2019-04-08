@@ -7,7 +7,8 @@
 ------------------
 **Introduction**
 - Day 1: *Serious Game*
-  - [Information](Day1)   
+  - [GD Reminder](GameDesignReminder)
+  - [Business](BusinessReminder)   
 
 **Let's do it**   
 [Step by Step](StepByStep)   
