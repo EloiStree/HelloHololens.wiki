@@ -14,6 +14,7 @@
 - Day 2: *Hello Hololens*
   - [Exercise](ToDoToday2)
   - [While installing](WhileItInstall)
+    - [TearDonw](TearDown)
   - [First Scene](HelloHololensStartScene)
 - Day 3: *Ready to use*
   - [Exercise](ToDoToday3)
