@@ -14,12 +14,15 @@
 - Day 2: *Hello Hololens*
   - [Exercise](ToDoToday2)
   - [While installing](WhileItInstall)
+  - [First Scene](HelloHololensStartScene)
 - Day 3: *Ready to use*
   - [Exercise](ToDoToday3)
+  - [Hands Tracking](HoloHandsTracking)
+  - [Custom Rewired](CustomRewired)
 - Day 4: *Move Your A***
   - [Exercise](ToDoToday4)   
+- [Project: Start & Solution](ProjectStartAndSolution)   
 
-[Exercise Resource](ExerciseResource)   
 [To download](ToDownload)   
 
 **Where to go now ?**
@@ -31,14 +34,15 @@
 - [First try with Hololens](FirstTry_HelloHololens)
 - Move Your Ass
   - [Start Pitch](MoveYourAssPitch) 
-  - End GCD
+  - [End GCD](MoveYourAssGCD)
   - V0 [Just Laser](MoveYourAss_JustLaser)
      - P: [Just lasers](Package_JustLaser)
   - V1 [Golden Dickbutt](MoveYourAss_GoldenDickbutt)
   - V2 [Move your A**Teroids](MoveYourAss_Asteroids)
     - P: [One Mesh Asteroids](Package_OneMeshAsteroids)
   - V3 [XR Input to Rewired](MoveYourAss_XRInputToRewired)
-     - [Example](MoveYourAss_XRInputToRewired_HololensExample)
+     - [Example Hololens](MoveYourAss_XRInputToRewired_HololensExample)
+     - [Example Oculus Go](MoveYourAss_XRInputToRewired_OculusGoExample)
 - Cthululu
   - V [Window Mixed Reality](Cthululu_WMR_Hololens)
 - UWP
@@ -49,6 +53,7 @@
   - [Hololens Hand Tracking](HololensHandsTracking)
   - [IsInFieldOfView](HololensIsInFieldOfView)
   - [Morse Detector*](MorseDetector)
+- [Hololens Scan](HoloScans)
 
 ## Hololens 2
 - [What we know about it ?](WhatWeKnowOfHololens2)
