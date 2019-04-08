@@ -16,7 +16,7 @@
 - [Question you should ask](QuestionYouShouldAskYourself)
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 ------------------
-**Let's do it**   
+**Let's code**   
 - Day 2: *Hello Hololens*
   - [Exercise](ToDoToday2)
   - [Step by Step](StepByStep)   
