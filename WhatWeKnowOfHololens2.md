@@ -1,5 +1,7 @@
 ⚠ Hololens are for Business consumer !!! Not for public consumer. ⚠    
+
 ⚠ If you think of a project, think it "big" with money behind. And none mass market?⚠   
+
 
 [![Default Alt](https://img.youtube.com/vi/QoQp9XnByw8/maxresdefault.jpg)](https://youtu.be/QoQp9XnByw8)  
 Playlist: To add
