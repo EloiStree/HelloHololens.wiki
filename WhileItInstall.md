@@ -3,11 +3,19 @@ _I have spend hours explaining VR to people. I learned something of it: Let's th
 #### What is classic AR ?
 _Display information in 3D world using external traggers_    
 **Test it! At least watch it:**   
-(WIP)
-#### What is ArKit ARCore AR ?
+- [Tshirt AR](https://youtu.be/Je4YCCKXYoY) 
+- [Visite cart AR](https://youtu.be/Runmu9JEcH0)
+- [Graffiti](https://youtu.be/vhpwJVn8oGY)
+
+#### What is ArKit ARCore Tango ?
 _Display information in 3D world using external traggers_    
-**Test it! At least watch it:**   
-(WIP)
+ **Test it! At least watch it:**   
+- [AR Tango](https://youtu.be/Qe10ExwzCqk)
+- [AR Core](https://youtu.be/NhJydpMkpug)
+- [AR Kit](https://youtu.be/-o7qr1NpeNI)
+- [AR Floor Design](https://youtu.be/4Aj5oeKksKw)
+- [AR Garden](https://youtu.be/HW9CGtMM7jg?t=52)
+
 
 #### What is classic VR ?
 _Immerse a user in an other world_   
@@ -17,7 +25,8 @@ _Immerse a user in an other world_
 #### What is classic Fake MR ?
 _Using the world to track use in space_  
 **Test it! At least watch it:**   
-(WIP)
+- Work with an engine
+- Turn a light on by looking
 
 #### What is classic Hololens MR ? 
 _Scan the world we interact with_    
