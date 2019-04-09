@@ -20,8 +20,10 @@ _Display information in 3D world using external traggers_
 #### What is classic VR ?
 _Immerse a user in an other world_   
 **Test it! At least watch it:**   
-(WIP)
-
+- [Echo Arena](https://youtu.be/KYlLV8Ifeew)
+- [Robot Recall](https://www.youtube.com/watch?v=1sFqN72Fim0)
+Top 10:
+- [2018](https://youtu.be/a24DHDGRZZA)
 #### What is classic Fake MR ?
 _Using the world to track use in space_  
 **Test it! At least watch it:**   
