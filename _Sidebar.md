@@ -89,6 +89,7 @@
 ## What next ?
 - [Learn Unity](LearnUnity)
 - [Learn MRTK](LearnMRTK)
+- [Learn VRTK](LearnVRTK)
 
 ### External Annex
 - [Learn Unity *(fr)*](http://eloistree.page.link/unity)
