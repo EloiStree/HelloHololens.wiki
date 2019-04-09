@@ -1,6 +1,6 @@
-
+![](https://lh3.googleusercontent.com/jBUEzv3o3DUweFkC4IsEvk-MFlY7mijqc9iPqJdFw-ynlUj2AIuEmCiDTOND44GJoGs9qbPCULVTqwqJpoh3yYrhcoXe7sUOh75Gh47udIdNQtetGCCpIhsw7AYAvdg7_Kk9fTPJ9-YK0dVwx7pcqXBA6Lrj9NmPKS2fkezzfGVwOCA1BJ-D9k7hJ7ggUNOPlT6dauvStpl9Wtf8ZlWAo6BwbLIH58hYCXq4p3hkfpRnzC9ITsLgQD-c2RR8Cn1tiRlBkkuYVysHPyKfQPokTHdNCYFPePV4gVUrBWXFRH5E1Hb_dwwkFJ-FCquKPJnIX9IicfRSKH5I5LC-bmJ6R_YBNuTICimwxnh_C3BRAkm1UfIqR85jlf0LMsxgbBVUgAvudq6xrkQ_ez-EAWNFmzQxV-Bmg_T3i6ZXF5Krla6lmUXcuHQ65rrPoxhD0Y5NyNDJvsAaImu-vUho96UKSm_Wnd1mr9-XTTPqG-8_tFYL3ZH_h17-77fPac5hyfHTkWA78fZs5Jwhav7S3QX3j3EE9zGyuAD-dDtRNoLCW95I3xPvXHm0c1f3uKczyuUcxIGAtMKJek4nctWGtF_J29fGKm_eSqxOcBW7AsaeOf5KF84jgGcRlPbvYcYyEVcY81qDdHbdmani8vyigyGj85MMslMPSGU7VAT2vgwbP6oPEi0bLi_NswESswZDV7jkSzAoRMbQVjoJCa3Hvk4f9nSn=w1897-h1019-no?pageId=116517711018925816495)
 ## First version
 _Front view allow to put information in front of the camera_
 [![Default Alt](https://img.youtube.com/vi/Nzbpakg8K7Q/mqdefault.jpg)](https://youtu.be/Nzbpakg8K7Q)  
 https://youtu.be/Nzbpakg8K7Q   
-Code access:  In coming
+Code access:  https://gitlab.com/eloistree/2019_04_08_frontalcameradisplay
