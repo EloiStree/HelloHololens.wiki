@@ -1,4 +1,4 @@
-⚠ Version 1.0 ⚠
+⚠ Version 1.0 ⚠   
 **MIC Objective:**
 - Learn the first step of using Hololens
 - Introduction to Unity3D for serious game
