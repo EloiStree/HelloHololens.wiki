@@ -33,7 +33,7 @@ _Let's start already !_
    - HoloToolkit-Unity-Examples-2017.4.3.0.unitypackage
  - Launch Unity Hub
    - Create Unity Account [here](https://id.unity.com/account/new)
-   - New project(Name: "Just Lasers Game")
+   - New project(Name: "Hello Holograms")
 - Import [HoloToolkit-Unity-2017.4.3.0.unitypackage](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/download/2017.4.3.0/HoloToolkit-Unity-2017.4.3.0.unitypackage)
 - Import [HoloToolkit-Unity-Examples-2017.4.3.0.unitypackage](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/download/2017.4.3.0/HoloToolkit-Unity-Examples-2017.4.3.0.unitypackage)
 - Switch Platform to Univerasl Window Program
@@ -57,16 +57,11 @@ _Let's start already !_
   - Debug 
 - Set Player Setting
   - Company name: Eloi Experiments
-  - Name: Just lasers Game
+  - Name: Hello Holograms
   - Other setting
     - Script Run : 4.x
     - Script Backend: .IL2CPP
     - Script API: .Net 4x
-#### Where to learn about Unity ?
-- [Unity Learn](#) //when interne access
-- [Eloi - Unity Starter Kit](http://unity.jams.center)
-- ... Some links
-
 ## Almost ready
 - Go in the "MyFirstHologram" scene
 - For my part I imported the ["Replicator of SG-1"](https://sketchfab.com/3d-models/replicator-0935ea47f04b4dbdb2a8b367a42d8c00)
@@ -79,10 +74,8 @@ _Let's start already !_
 - When it is compile open the visual studio project created
 - Be sure that you target:
   - x86, Debug, USB Device
-
 - On the Hololens unlock the developer mode
   - Bloom > Setting > Update & Security > For Developers > Set On
-
 - On your computer [unlock the developer mode](https://www.youtube.com/watch?v=-gnPULqe1MY)
 - Pair the Hololens 
   - Bloom > Setting > Update & Security > For Developers > Pair
@@ -94,11 +87,11 @@ _Let's start already !_
 - Visual ask if you want to rebuild: Accept
 - Take a cookie and make a break.
 - If he did not push it and it compiled, Click again to USB Device to push with the Hololens on your head
-- Tad aha :) ! You first Dickbutt Hologram.
+- Tad aha :) ! You first Hologram.
 
 ## Let's speak about Unity
-_Check that every body has the minium knowledge of Unity_
-
+_Check that you has the minimum knowledge of Unity_
+See [Learn about Unity](LearnUnity)
 
 ### Overview
 _Let's look around what is Unity_
@@ -112,7 +105,6 @@ _Let's look around what is Unity_
 - Setting : Top Menu
 - Cheat code : Asset store
 - Game : Build & Run
-[... See more](FirstStepInUnity)
 
 ### Mesh>Texture>Material>GameObject/Transfom>Prefab
 - What is a mesh ?
@@ -125,8 +117,6 @@ _Let's look around what is Unity_
 - Why we speak about "As easy as a drag & drop" in Unity ?
 - What is a prefab ?
 - What is a Unitypackage ?
-[... See more](FirstAssetInUnity)
-
 
 ### Your first script
 _Scripts are not really programmation ;)_
@@ -138,8 +128,6 @@ _Scripts are not really programmation ;)_
 - Simplicity !
 - Unity Event ? Why not delegate ?
 - Game Designer ?   
-[... See more](FirstScriptInUnity)
-
 
 # DAY 2
 _Time to code and learn the basic_
@@ -159,4 +147,4 @@ Main Wifi Service:
   - Heat
   - Process
 ---------------------------------------
-More in the exercice DAY 3 / DAY 4
+More in the exercise [DAY 3](ToDoToday3) / [DAY 4](ToDoToday4)
