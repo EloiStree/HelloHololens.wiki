@@ -26,17 +26,18 @@ Top 10:
 - [2018](https://youtu.be/a24DHDGRZZA)
 #### What is classic Fake MR ?
 _Using the world to track use in space_  
-**Test it! At least watch it:**   
-- Work with an engine
-- Turn a light on by looking
+**Test it! At least watch it:**
+![Fake MR](https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageFileData/RE1DkM6?ver=d01b&w=498&h=408&q=90&m=6&b=%23FFF0F0F0&f=jpg&o=f&p=0&aim=true)
 
 #### What is classic Hololens MR ? 
 _Scan the world we interact with_    
 **Test it! At least watch it:**   
-(WIP)
+- See [Reddit compilation](RedditCheck)
+- Work with an engine ?
+- Turn a light on by looking ? 
 
 #### What is XR ?
-_Community trolling about Window Mixed Reality ;)_  
+_Community trolling about Mixed Reality ;)_  
 
 
 
