@@ -7,6 +7,11 @@
 Playlist: To add
 
 [ Where to buy it](https://www.microsoft.com/en-IE/hololens)
+## USB C
+Now the Hololens have USB C :)
+
+## Custom-able as WMR
+Hololens can be custom and publish in different ways like for WMR.
 
 ## Interaction
 - Hands tracking is better
