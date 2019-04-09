@@ -22,7 +22,7 @@ _Let's start already !_
    - Install Unity 2018.3.4f1
     - [x] Documentation
 	- [x] UWP Build Support
-	- [x] Windows Build Support (IL2CCP)
+	- [x] Windows Build Support ([IL2CCP](https://docs.unity3d.com/Manual/IL2CPP.html))
 	- [x] UWP Build Suppor (.Net)	
 - Install [Visual Studio Community 2017](https://visualstudio.microsoft.com/fr/downloads/) (if not installed by Unity)
 - Install [Window SDK 10](https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk)
