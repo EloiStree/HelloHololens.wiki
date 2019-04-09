@@ -1,0 +1,13 @@
+# Edition One: MIC Brussels (08-04-2019)
+- Ismail Abdulqadar Farah
+- Mattia Collalti 
+- Marceli Hawrysz
+- Jorick De Clercq
+- Lisa Buccheri
+- Ikrame El Arabi
+- Théo Constant
+- Anne-Gaëlle JULIEN
+- Santiago Astete
+- Xun Huang
+- Balthazar Kabeya
+- Samuel Coman
