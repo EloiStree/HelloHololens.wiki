@@ -1,10 +1,11 @@
 # Reddit 
+[Full Playlist](https://www.youtube.com/watch?v=3fXlPw_FGLg&list=PLFAQMlaJo92LKM-_cJ_PdTVHcPX84_9Vd)
 ## Best of
 - [Pipe viewer](https://www.reddit.com/r/HoloLens/comments/82w1up/hololens_for_accurate_subsurface_pipe_layouts/)
 - [Cool game](https://www.reddit.com/r/HoloLens/comments/83sj0i/heat_hololens_helicopter_action/)
--[Good mapping app](https://www.reddit.com/r/HoloLens/comments/8d1fw3/holoherald_practical_mapping_review/)
--[hardhat solution for hololens](https://www.reddit.com/r/HoloLens/comments/8jeefv/trimble_hardhat_solution_for_hololens_overview/)
--[Use it for Architectural purpose](https://www.reddit.com/r/HoloLens/comments/8yah74/mixed_reality_project_with_hololens_for/)
+- [Good mapping app](https://www.reddit.com/r/HoloLens/comments/8d1fw3/holoherald_practical_mapping_review/)
+- [hardhat solution for hololens](https://www.reddit.com/r/HoloLens/comments/8jeefv/trimble_hardhat_solution_for_hololens_overview/)
+- [Use it for Architectural purpose](https://www.reddit.com/r/HoloLens/comments/8yah74/mixed_reality_project_with_hololens_for/)
 - [Best use case | Dished in Hololens](https://www.reddit.com/r/HoloLens/comments/9xpk9c/one_of_the_best_use_cases_ive_found_for_hololens/)
 - [HoloLinc](https://www.reddit.com/r/HoloLens/comments/9qnwzu/hololinc_a_fully_digitalised_sales_process_for/)
 - [Unity & Hololens Building is terrible](https://www.reddit.com/r/HoloLens/comments/9nj9k0/the_development_experience_is_terrible/)
