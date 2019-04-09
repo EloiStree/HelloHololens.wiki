@@ -1,5 +1,3 @@
-⚠ This workshop is under construction. (First Version) ⚠
-
 # Hello Hololens for Video Game industry
 ![Game Example of Hololens](Image/06oy4giku0b5xieyxdx7rhsfz398kkp1.png)
 **Subject:**  The "Hello Hololens" workshop for Unity is a introduction to offer knowledge about how to create serious game on the Hololens platform for people that want to work on the device in a near future.
