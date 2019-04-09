@@ -6,7 +6,7 @@
 
 **My Objective:**
 - Guess what will look like the 4-8 years technologies.
-- Learn the limitation of Hololens for my future clients
+- Learn the limitations of Hololens for my future clients
 - Have fun with Hololens
 
 
