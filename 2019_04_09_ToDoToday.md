@@ -20,6 +20,8 @@
 - Rewired with Oculus Go
 - Learn to recover the Hololens Hands Position & state
 - Learn to link Hololens to MRTK 
+- [Reddit check up](RedditCheck)
+- [What we know of the Hololens 2 ?](https://github.com/EloiStree/HelloHololens/wiki/Hololens2)
 
 # Day1, 9 April 2019
 ## What we do today ?
@@ -57,3 +59,6 @@
      - Partenaria freelance (ex: Wifi map) (1 dev)
  - Head hunter in VR hackathon
 - Why the wheelchair ('-__-) ?
+
+# Remark
+- "I have difficulty to find how to make an AR app that could not be done with classic app". 
