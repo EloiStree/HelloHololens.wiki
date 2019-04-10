@@ -27,7 +27,7 @@
     - [Reddit](RedditCheck)
 - Day 3: *Ready to use*
   - [Exercise](ToDoToday3)
-  - [MRTK](WhatIsMRTK)
+  - [MRTK](LearnMRTK)
   - [Hands Tracking](HoloHandsTracking)
   - [Custom Rewired](CustomRewired)
 
