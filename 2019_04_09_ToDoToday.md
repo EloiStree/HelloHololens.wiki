@@ -47,7 +47,10 @@
  - Breaking Bad anecdote
  - Create a job is more easy than requested it
    - Theta S
+     - Arnaud Jopart
    - 4 words pitch
+     - Fabien Benetou (XR, Web, Freelancer, Expert)
+     - Eloi Stree (VR guy, Hackathon, Prototyping, Teaching) (Bonus: Wheelchair)
    - Prototyping: 
      - Preview Labs (1-2 dev),
      - One Bonsai (1-2 dev, 1 artists)
