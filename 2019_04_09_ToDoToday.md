@@ -46,10 +46,11 @@
 - Job in the game industry ?
  - Breaking Bad anecdote
  - Create a job is more easy than requested it
-   - Theta S
-     - Arnaud Jopart
+   - Example of the Theta S:
+     - [Arnaud Jopart](https://www.linkedin.com/in/arnaudjopart/) with the Hololens
+     - [Cyril Mattern](https://www.linkedin.com/in/cyril-matterne/) with Oculus
    - 4 words pitch
-     - Fabien Benetou (XR, Web, Freelancer, Expert)
+     - [Fabien Benetou](https://www.linkedin.com/in/benetoufabien/) (XR, Web, Freelancer, Expert)
      - Eloi Stree (VR guy, Hackathon, Prototyping, Teaching) (Bonus: Wheelchair)
    - Prototyping: 
      - Preview Labs (1-2 dev),
