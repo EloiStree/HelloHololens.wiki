@@ -59,6 +59,8 @@
      - Partenaria freelance (ex: Wifi map) (1 dev)
  - Head hunter in VR hackathon
 - Why the wheelchair ('-__-) ?
+- Can we connect a Xbox controller ?
 
 # Remark
 - "I have difficulty to find how to make an AR app that could not be done with classic app". 
+- Can we c
