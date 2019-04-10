@@ -63,4 +63,3 @@
 
 # Remark
 - "I have difficulty to find how to make an AR app that could not be done with classic app". 
-- Can we c
