@@ -143,3 +143,71 @@ public class ActionOnLongFocus : MonoBehaviour, IFocusable
     }
 }
 ```  
+
+
+# Fake
+## Rotation
+```  cs
+public class FakeCamera : MonoBehaviour
+{
+    public Transform m_affectedTransform;
+    public float m_horizontalRotation = 40f;
+    public float m_verticalRotation = 40f;
+    public float m_currentRotationHorizontal;
+    public float m_currentRotationVertical;
+
+    void Update()
+    {
+        Vector2 rotateCameraOf = new Vector2(Input.GetAxis("Horizontal")*m_horizontalRotation, Input.GetAxis("Vertical") * m_verticalRotation);
+        m_currentRotationHorizontal += rotateCameraOf.x * Time.deltaTime;
+        m_currentRotationVertical += rotateCameraOf.y * Time.deltaTime;
+        m_affectedTransform.localRotation =Quaternion.Euler( new Vector3(-m_currentRotationVertical, m_currentRotationHorizontal, 0));
+
+    }
+    public void Reset()
+    {
+        m_affectedTransform = this.transform;
+    }
+}
+
+``` 
+## Movement
+```  cs
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class FakeCameraMouvement : MonoBehaviour
+{
+    public Transform m_affected;
+    public Vector3 m_speed = Vector3.one;
+
+    void Update()
+    {
+        Vector3 direction = Vector3.zero;
+        if (Input.GetKey(KeyCode.Keypad6)) direction.x += 1f;
+        if (Input.GetKey(KeyCode.Keypad4)) direction.x -= 1f;
+        if (Input.GetKey(KeyCode.Keypad8)) direction.y += 1f;
+        if (Input.GetKey(KeyCode.Keypad5)) direction.y -= 1f;
+        if (Input.GetKey(KeyCode.Keypad7)) direction.z += 1f;
+        if (Input.GetKey(KeyCode.Keypad1)) direction.z -= 1f;
+        m_affected.Translate(Time.deltaTime * Mutiply(m_speed, direction), Space.Self);
+    }
+
+    private Vector3 Mutiply(Vector3 speed, Vector3 direction)
+    {
+        direction.x *= speed.x;
+        direction.y *= speed.y;
+        direction.z *= speed.z;
+        return direction;
+
+    }
+
+    private void Reset()
+    {
+        m_affected = transform;
+    }
+}
+
+``` 
