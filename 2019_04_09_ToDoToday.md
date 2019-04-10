@@ -1,7 +1,6 @@
 # Day2, 10 April 2019
 ## What we do today ?
 - If you have question what can you ask me, who I am ?
-  - Aslo
 - Demo of how to recover a 3D mesh
 - Learn about [MRTK](LearnMRTK), [VRTK](LearnVRTK)
 - Import MRTK
@@ -57,4 +56,4 @@
      - One Bonsai (1-2 dev, 1 artists)
      - Partenaria freelance (ex: Wifi map) (1 dev)
  - Head hunter in VR hackathon
-
+- Why the wheelchair ('-__-) ?
