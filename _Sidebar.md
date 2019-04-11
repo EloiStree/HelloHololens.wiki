@@ -15,7 +15,9 @@
 - [Question you should ask](QuestionYouShouldAskYourself)
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 - [To do today](2019_04_09_ToDoToday)
-- Contact me: [Discord](https://www.patreon.com/posts/22339047),[Linked In](https://www.linkedin.com/in/eloistree/)
+- Contact me: 
+  - [Discord](https://www.patreon.com/posts/22339047)
+  - [Linked In](https://www.linkedin.com/in/eloistree/)
 ------------------
 **Let's code**   
 - Day 2: *Hello Hololens*
