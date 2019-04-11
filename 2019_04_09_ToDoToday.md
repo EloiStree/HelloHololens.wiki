@@ -7,7 +7,7 @@
 - [Simulate Hololens view](HololensFieldOfView)
 - [Display information on he border of the Hololens View](FrontalCameraDisplay)
 - Learn to recover the [Hololens Hands Position & state](HololensHandsTracking)
-- Learn to link Hololens to rewired by using MRTK 
+- [Learn to link Hololens to rewired by using MRTK](CustomRewired) 
 - [Soooo many headset. Let's resume it quickly](https://github.com/EloiStree/HelloVirtualReality/wiki/M%238001)
 ## projects
 - [First try with Hololens](FirstTry_HelloHololens)
