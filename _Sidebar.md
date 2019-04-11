@@ -11,7 +11,7 @@
 
 ## Index
 - [Introduction](Home)
-- [Question you should ask](QuestionYouShouldAskYourself)
+- [Should ask yourself](QuestionYouShouldAskYourself)
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 - [To do today](ToDoToday)
 - Contact me: 
