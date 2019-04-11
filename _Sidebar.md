@@ -124,5 +124,5 @@ _Note I am taking during the construction of this workshop_
 - [Week 2](DraftNoteWeek2)
 - [Week 3](DraftNoteWeek3)
 - [Week 4](DraftNoteWeek4)
-- [Move Your a**!](MoveYourAss)
+- [Feb-April 2019](2019_02_22to2019_04_8)
 - [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
