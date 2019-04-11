@@ -1,7 +1,7 @@
 # Day3, 11 April 2019
 ## What we do today ?
 - Learn about [MRTK](LearnMRTK), [VRTK](LearnVRTK)
-- Dumb prove interface: Implement a gaze button
+- Dumb prove interface: [Implement a gaze button](HelloHololensStartScene)
 - [Reddit check up](RedditCheck)
 - [What we know of the Hololens 2 ?](Hololens2)
 - Learn to recover the Hololens Hands Position & state
