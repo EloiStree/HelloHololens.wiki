@@ -9,13 +9,13 @@
 - Learn the limitations of Hololens for my future clients
 - Have fun with Hololens
 
-
 ## Index
 - [Introduction](Home)
 - [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
 - [Question you should ask](QuestionYouShouldAskYourself)
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 - [To do today](2019_04_09_ToDoToday)
+- Contact me: [Discord](https://www.patreon.com/posts/22339047),[Linked In](https://www.linkedin.com/in/eloistree/)
 ------------------
 **Let's code**   
 - Day 2: *Hello Hololens*
