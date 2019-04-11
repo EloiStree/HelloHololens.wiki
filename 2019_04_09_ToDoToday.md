@@ -1,27 +1,63 @@
+# Day3, 11 April 2019
+## What we do today ?
+- Learn about [MRTK](LearnMRTK), [VRTK](LearnVRTK)
+- Dumb prove interface: Implement a gaze button
+- [Reddit check up](RedditCheck)
+- [What we know of the Hololens 2 ?](Hololens2)
+- Learn to recover the Hololens Hands Position & state
+- Learn to link Hololens to rewired by using MRTK 
+- Soooo many headset. Let's resume it quickly.
+## projects
+- [First try with Hololens](FirstTry_HelloHololens)
+- Move Your Ass
+  - [Start Pitch](MoveYourAssPitch) 
+  - [End GCD](MoveYourAssGCD)
+  - V0 [Just Laser](MoveYourAss_JustLaser)
+     - P: [Just lasers](Package_JustLaser)
+  - V1 [Golden Dickbutt](MoveYourAss_GoldenDickbutt)
+  - V2 [Move your A**Teroids](MoveYourAss_Asteroids)
+    - P: [One Mesh Asteroids](Package_OneMeshAsteroids)
+  - V3 [XR Input to Rewired](MoveYourAss_XRInputToRewired)
+     - [Example Hololens](MoveYourAss_XRInputToRewired_HololensExample)
+     - [Example Oculus Go](MoveYourAss_XRInputToRewired_OculusGoExample)
+- Cthululu
+  - V [Window Mixed Reality](Cthululu_WMR_Hololens)
+- UWP
+  - [Jams Countdown](JamsCountdown)
+- Tool: 
+  - [Hololens Field of View](HololensFieldOfView)
+  - [Frontal Camera Display](FrontalCameraDisplay)
+  - [Hololens Hand Tracking](HololensHandsTracking)
+  - [IsInFieldOfView](HololensIsInFieldOfView)
+  - [Morse Detector*](MorseDetector)
+
+
+
+
 # Day2, 10 April 2019
 ## What we do today ?
-- If you have question what can you ask me, who I am ?
-- Demo of how to recover a 3D mesh
+- ~~If you have question what can you ask me, who I am ?~~
+- ~~Demo of how to recover a 3D mesh~~
 - Learn about [MRTK](LearnMRTK), [VRTK](LearnVRTK)
-- Import MRTK
-- Demo of [Holo basic interaction](HelloHololensStartScene)
-  - Spatial Perception
-  - On Focus
-  - On Click
-  - Speech Recognition
-  - Spatial Audio
-  - Near Clip ?
+- ~~Import MRTK~~
+- ~~Demo of [Holo basic interaction](HelloHololensStartScene)~~
+  - ~~Spatial Perception~~
+  - ~~On Focus~~
+  - ~~On Click~~
+  - ~~Speech Recognition~~
+  - ~~Spatial Audio~~
+  - ~~Near Clip ?~~
 - Create a fake camera rotation
 - Create a fake camera movement
-- Quick Explain of UI
-  - Implement a slider
-  - Implement a button
+- ~~Quick Explain of UI~~
+  - ~~Implement a slider~~
+  - ~~Implement a button~~
   - Implement a gaze button
 - Rewired with Oculus Go
 - Learn to recover the Hololens Hands Position & state
 - Learn to link Hololens to MRTK 
 - [Reddit check up](RedditCheck)
-- [What we know of the Hololens 2 ?](https://github.com/EloiStree/HelloHololens/wiki/Hololens2)
+- [What we know of the Hololens 2 ?](Hololens2)
 
 # Day1, 9 April 2019
 ## What we do today ?
