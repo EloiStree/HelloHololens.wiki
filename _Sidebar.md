@@ -11,7 +11,6 @@
 
 ## Index
 - [Introduction](Home)
-- [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
 - [Question you should ask](QuestionYouShouldAskYourself)
 - [Screenshot Album >](https://photos.app.goo.gl/Hrz9VUBHpQxsAaeL9)
 - [To do today](2019_04_09_ToDoToday)
@@ -126,4 +125,4 @@ _Note I am taking during the construction of this workshop_
 - [Week 3](DraftNoteWeek3)
 - [Week 4](DraftNoteWeek4)
 - [Move Your a**!](MoveYourAss)
-- [All Page](AllPages)
+- [Register to the workshop >](https://www.eventbrite.co.uk/e/hellolo-world-develop-a-serious-game-for-the-hololens-using-unity-tickets-55408619673?aff=eac2)
