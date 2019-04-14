@@ -1,7 +1,6 @@
 ⚠ Version 1.0 ⚠   
-**MIC Objective:**
+**Main Objective:**
 - Learn the first step of using Hololens
-- Introduction to Unity3D for serious game
 - Give the will to create game with MR after the workshop
 
 **My Objective:**
@@ -109,12 +108,6 @@
 - [Holo & Unity](Holo2Unity) 
 - [Army & Hololens](ArmyAndHololens)
 - [After the workshop](WhatNow) 
-
-
----------------
-## Thanks to MIC Brussels
-![Logo MIC](Image/fdikvvbkpp5tnsz5zgchxxk4e3y0fxcf.png)
-*This workshop is requested by the Microsoft Innovation Center Brussels*
 
 ---------------
 # Draft notes
