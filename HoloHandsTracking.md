@@ -2,8 +2,8 @@ In version of the Hololens 1, the code to track the hands are not available dire
 Find here the code to access them.  
 
 ## Post-Mortem
-[![Default Alt](https://img.youtube.com/vi/kRrytDc6AcU/maxresdefault.jpg)](https://youtu.be/kRrytDc6AcU)  
-https://youtu.be/kRrytDc6AcU
+[![Default Alt](https://img.youtube.com/vi/2TUX-qeiJHw/maxresdefault.jpg)](https://youtu.be/2TUX-qeiJHw)  
+https://youtu.be/2TUX-qeiJHw
 
 Required:
 - [Mixed Reality Tool Kit](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases/tag/2017.4.3.0-Refresh) 
